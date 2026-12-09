@@ -42,6 +42,7 @@ ul{padding-left:1.3em}
 <tr><td>Advertising ID and other device identifiers</td><td>Yes, only after you agree</td><td>Show ads</td><td>Google AdMob</td></tr>
 <tr><td>Approximate location (from IP address)</td><td>Yes, only after you agree</td><td>Show ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Ad interactions and diagnostics</td><td>Yes, only after you agree</td><td>Show and measure ads, prevent fraud</td><td>Google AdMob</td></tr>
+<tr><td>Crash reports (error details, device model, Android version, random install ID)</td><td>Only the reports you choose to send</td><td>Find and fix crashes</td><td>Google Firebase Crashlytics (as our service provider)</td></tr>
 </tbody>
 </table></div>
 
@@ -72,8 +73,17 @@ ul{padding-left:1.3em}
 <li>Reset or delete your advertising ID in Android Settings → Privacy → Ads.</li>
 </ul>
 
+<h2>Crash reports</h2>
+<p>If the app closes unexpectedly, it saves a crash report on your device and <strong>sends nothing</strong>. The next time you open the app, it asks whether to send it:</p>
+<ul>
+<li><strong>Send</strong> sends that one report. <strong>Don't send</strong> deletes it.</li>
+<li><strong>Always send</strong> sends this and future reports automatically. You can turn this off any time in <strong>Settings → Send crash reports</strong>.</li>
+</ul>
+<p>A crash report contains the error details (stack trace and app state at the time of the crash), your device model, Android version and free storage/memory at that moment, the app version, and a random identifier for this installation of the app (used to count how many installs a crash affects). It does not contain your cards, collection, photos, advertising ID, name or contact details.</p>
+<p>Reports are processed by <strong>Google Firebase Crashlytics</strong> on our behalf and kept for 90 days. Google does not use them for advertising. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>. To delete crash reports you sent, contact us at the address above.</p>
+
 <h2>Analytics</h2>
-<p>The app does not use Google Analytics, Firebase or any other analytics service.</p>
+<p>The app does not use Google Analytics for Firebase or any other analytics service. Firebase is used only for the crash reports described above.</p>
 
 <h2>Security</h2>
 <p>All data the app sends is encrypted in transit (HTTPS).</p>
