@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Tide Pup</title>
+<path d="M150 160c24 4 36-8 40-22-14 6-26 4-34 0z" fill="#2E8BE6"/>
+<ellipse cx="100" cy="148" rx="54" ry="36" fill="#4FB3FF"/>
+<ellipse cx="100" cy="158" rx="32" ry="20" fill="#DFF4FF"/>
+<circle cx="100" cy="92" r="46" fill="#4FB3FF"/>
+<path d="M60 70c-14-4-22 6-20 18 10-2 16-6 20-12zM140 70c14-4 22 6 20 18-10-2-16-6-20-12z" fill="#2E8BE6"/>
+<path d="M78 50q22-22 44 0-10-4-22-4t-22 4z" fill="#DFF4FF"/>
+<path d="M88 46q12-16 24 0" fill="none" stroke="#2E8BE6" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="100" cy="110" rx="26" ry="17" fill="#DFF4FF"/>
+<circle cx="80" cy="88" r="10" fill="#0E1A3A"/><circle cx="120" cy="88" r="10" fill="#0E1A3A"/>
+<circle cx="83" cy="84" r="3.5" fill="#fff"/><circle cx="123" cy="84" r="3.5" fill="#fff"/>
+<ellipse cx="100" cy="104" rx="6" ry="4" fill="#0E1A3A"/>
+<path d="M90 112q10 8 20 0" fill="none" stroke="#0E1A3A" stroke-width="3" stroke-linecap="round"/>
+<path d="M76 112h-14M76 117l-12 4M124 112h14M124 117l12 4" stroke="#2E8BE6" stroke-width="2" stroke-linecap="round"/>
+<path d="M50 160c-14 6-20 18-14 24 10 0 18-10 22-18zM150 160c14 6 20 18 14 24-10 0-18-10-22-18z" fill="#2E8BE6"/>
+</svg>

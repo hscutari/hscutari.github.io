@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><title>Volt Jelly</title>
+<g fill="none" stroke-width="7" stroke-linecap="round">
+<path d="M62 120q-6 22 6 34t2 34" stroke="#B57CFF"/><path d="M86 126q-4 20 6 30t0 32" stroke="#FFD43B"/>
+<path d="M114 126q4 20-6 30t0 32" stroke="#B57CFF"/><path d="M138 120q6 22-6 34t-2 34" stroke="#FFD43B"/></g>
+<path d="M36 112c0-46 28-78 64-78s64 32 64 78c-14 12-30 8-42 2-8 8-36 8-44 0-12 6-28 10-42-2z" fill="#9B5CFF"/>
+<path d="M54 98c0-34 20-54 46-54" fill="none" stroke="#D6B8FF" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+<path d="M102 52 90 76h12l-8 22 22-30h-12l8-16z" fill="#FFD43B"/>
+<circle cx="78" cy="92" r="9" fill="#1C1033"/><circle cx="122" cy="92" r="9" fill="#1C1033"/>
+<circle cx="81" cy="89" r="3" fill="#fff"/><circle cx="125" cy="89" r="3" fill="#fff"/>
+<path d="M92 104q8 7 16 0" fill="none" stroke="#1C1033" stroke-width="3" stroke-linecap="round"/>
+<circle cx="64" cy="104" r="6" fill="#FF7AC8" opacity=".6"/><circle cx="136" cy="104" r="6" fill="#FF7AC8" opacity=".6"/>
+</svg>

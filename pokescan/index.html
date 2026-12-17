@@ -22,7 +22,7 @@
 :root{--pink:#FF2E93;--violet:#5B1EFF;--cyan:#5EF6FF;--navy:#0C1038;--ink:#f4f2ff;--muted:#c9c2e8}
 *{box-sizing:border-box}
 html{background:var(--navy)}
-body{margin:0;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+body{margin:0;overflow-x:hidden;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   background:radial-gradient(1200px 700px at 10% -10%,rgba(255,46,147,.55),transparent 60%),
              radial-gradient(1000px 700px at 100% 10%,rgba(91,30,255,.6),transparent 60%),var(--navy);min-height:100vh}
 a{color:var(--cyan)}
@@ -47,6 +47,19 @@ h1 span{color:var(--cyan)}
 .phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/16;border-radius:34px;overflow:hidden;
   box-shadow:0 0 0 2px rgba(94,246,255,.6),0 0 40px rgba(94,246,255,.35),0 30px 60px rgba(0,0,0,.45);background:#1a1030}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
+.stage{position:relative;justify-self:center;width:min(300px,62vw)}
+.stage .phone{position:relative;z-index:2;width:100%}
+.fan{position:absolute;width:46%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.45));z-index:1}
+.fan.c1{left:-34%;top:8%;transform:rotate(-14deg)}
+.fan.c2{right:-34%;top:14%;transform:rotate(12deg)}
+.fan.c3{left:-26%;bottom:4%;transform:rotate(-6deg);z-index:3;width:40%}
+.fan.c4{right:-24%;bottom:-2%;transform:rotate(9deg);z-index:3;width:40%}
+.features li img{width:64px;height:64px;display:block;margin-bottom:8px}
+.shots{margin:56px 0 0;text-align:center}
+.shots h2{font-size:1.6rem;margin:0 0 6px}
+.shots p{color:var(--muted);margin:0 0 22px}
+.shots .row{display:flex;gap:20px;justify-content:center}
+.shots img{width:min(260px,44vw);height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 8px;padding:0;list-style:none}
 .features li{background:rgba(12,16,56,.6);border:1px solid rgba(94,246,255,.25);border-radius:18px;padding:20px}
 .features b{display:block;font-size:1.05rem;margin-bottom:4px}
@@ -58,6 +71,9 @@ h1 span{color:var(--cyan)}
 footer{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 @media (max-width:760px){
+  .stage{margin:0 auto;width:min(240px,52vw)}
+  .fan{width:40%}.fan.c1{left:-30%}.fan.c2{right:-30%}.fan.c3{left:-28%;width:36%}.fan.c4{right:-28%;width:36%}
+  .shots .row{gap:10px}
   .hero{grid-template-columns:1fr;gap:28px;padding-top:24px;text-align:center}
   .lead{margin-left:auto;margin-right:auto}
   .stores{justify-content:center}
@@ -94,18 +110,33 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     </div>
     <p class="fine" data-i18n="fine">Free. No scan limits. No account needed.</p>
   </div>
-  <div class="phone">
+  <div class="stage">
+    <img class="fan c1" src="assets/card-tide-pup.svg" alt="" width="250" height="350">
+    <img class="fan c2" src="assets/card-sprout-hog.svg" alt="" width="250" height="350">
+    <img class="fan c3" src="assets/card-volt-jelly.svg" alt="" width="250" height="350">
+    <img class="fan c4" src="assets/card-ember-fox.svg" alt="" width="250" height="350">
+    <div class="phone">
     <video id="clip" autoplay muted loop playsinline preload="metadata" poster="assets/poster-en.jpg" aria-label="Animation of the app scanning two cards and showing their prices">
       <source src="assets/scanner-en.mp4" type="video/mp4">
     </video>
   </div>
+  </div>
 </section>
 
 <ul class="features">
-  <li><b data-i18n="f1t">Instant scan</b><p data-i18n="f1">Hold the card in front of the camera. It is detected automatically, no button to press.</p></li>
-  <li><b data-i18n="f2t">Market prices</b><p data-i18n="f2">See the market, low and high price for each card, so you know what your binder is worth.</p></li>
-  <li><b data-i18n="f3t">Scan a stack</b><p data-i18n="f3">Add card after card to a batch and get the total value of the whole pile.</p></li>
+  <li><img src="assets/creatures/ember-fox.svg" alt="" width="64" height="64"><b data-i18n="f1t">Instant scan</b><p data-i18n="f1">Hold the card in front of the camera. It is detected automatically, no button to press.</p></li>
+  <li><img src="assets/creatures/tide-pup.svg" alt="" width="64" height="64"><b data-i18n="f2t">Market prices</b><p data-i18n="f2">See the market, low and high price for each card, so you know what your binder is worth.</p></li>
+  <li><img src="assets/creatures/volt-jelly.svg" alt="" width="64" height="64"><b data-i18n="f3t">Scan a stack</b><p data-i18n="f3">Add card after card to a batch and get the total value of the whole pile.</p></li>
 </ul>
+
+<section class="shots" aria-labelledby="shots-title">
+  <h2 id="shots-title" data-i18n="st">See it in the app</h2>
+  <p data-i18n="sp">Every card with its picture, set and market price.</p>
+  <div class="row">
+    <img id="shot1" src="assets/shot-en-US-phone-01.jpg" alt="Card detail screen with the market, low and high price" width="540" height="960" loading="lazy">
+    <img id="shot2" src="assets/shot-en-US-phone-02.jpg" alt="Search results with a price under each card" width="540" height="960" loading="lazy">
+  </div>
+</section>
 
 <section class="qr hide-mobile" aria-labelledby="qr-title">
   <img src="assets/qr.png" alt="QR code for this page" width="132" height="132">
@@ -122,7 +153,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     <a href="privacy/" data-i18n="privacy">Privacy policy</a>
     <a href="mailto:pokescan.sprt@gmail.com">pokescan.sprt@gmail.com</a>
   </nav>
-  <p data-i18n="legal">PokeScan is an independent fan app by Henrique Scutari. It is not produced, endorsed, supported or affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company. Cards in the animation are made up. Prices come from public market data and are a guide, not an offer.</p>
+  <p data-i18n="legal">PokeScan is an independent fan app by Henrique Scutari. It is not produced, endorsed, supported or affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company. Creatures and cards in the illustrations and animation are made up; screenshots show the app with real card data. Prices come from public market data and are a guide, not an offer.</p>
   <p class="fine" data-i18n="badges">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</p>
 </footer>
 </div>
@@ -144,15 +175,17 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
       f3t:'Escaneie a pilha',f3:'Adicione carta após carta em um lote e veja o valor total da pilha toda.',
       qrt:'Está no computador?',qr:'Escaneie este código com a câmera do celular para abrir esta página e baixar o app.',
       help:'Ajuda e contato',privacy:'Política de privacidade',
-      legal:'O PokeScan é um app independente de fã, feito por Henrique Scutari. Não é produzido, endossado, apoiado nem afiliado à Nintendo, Creatures, GAME FREAK ou The Pokémon Company. As cartas da animação são fictícias. Os preços vêm de dados públicos de mercado e são uma referência, não uma oferta.',
+      legal:'O PokeScan é um app independente de fã, feito por Henrique Scutari. Não é produzido, endossado, apoiado nem afiliado à Nintendo, Creatures, GAME FREAK ou The Pokémon Company. As criaturas e cartas das ilustrações e da animação são fictícias; as capturas de tela mostram o app com dados reais de cartas. Os preços vêm de dados públicos de mercado e são uma referência, não uma oferta.',
       badges:'Google Play e o logotipo do Google Play são marcas da Google LLC. App Store é uma marca de serviço da Apple Inc.',
+      st:'Veja no app',sp:'Cada carta com imagem, coleção e preço de mercado.',
+      shot1:'Tela de detalhes da carta com o preço de mercado, mínimo e máximo',shot2:'Resultados da busca com o preço abaixo de cada carta',
       playAlt:'Disponível no Google Play',iosAlt:'Baixar na App Store'
     }
   };
   var EN={};
   document.querySelectorAll('[data-i18n]').forEach(function(e){EN[e.dataset.i18n]=e.textContent});
   document.querySelectorAll('[data-i18n-html]').forEach(function(e){EN[e.dataset.i18nHtml]=e.innerHTML});
-  EN.title=document.title;EN.playAlt='Get it on Google Play';EN.iosAlt='Download on the App Store';
+  EN.title=document.title;EN.shot1=document.getElementById('shot1').alt;EN.shot2=document.getElementById('shot2').alt;EN.playAlt='Get it on Google Play';EN.iosAlt='Download on the App Store';
 
   var q=new URLSearchParams(location.search);
   var src=(q.get('src')||q.get('utm_source')||'landing').replace(/[^\w.-]/g,'').slice(0,40)||'landing';
@@ -172,6 +205,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     ib.alt=d.iosAlt;
     document.getElementById('play').href='https://play.google.com/store/apps/details?id='+PLAY_ID+
       '&hl='+(lang==='pt'?'pt_BR':'en')+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=web&utm_campaign=landing');
+    var sl=lang==='pt'?'pt-BR':'en-US';
+    ['1','2'].forEach(function(n){var im=document.getElementById('shot'+n);im.src='assets/shot-'+sl+'-phone-0'+n+'.jpg';im.alt=d['shot'+n];});
     var v=document.getElementById('clip'),f=lang==='pt'?'pt':'en';
     if(v.dataset.l!==f){v.dataset.l=f;v.poster='assets/poster-'+f+'.jpg';v.querySelector('source').src='assets/scanner-'+f+'.mp4';v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}
   }
