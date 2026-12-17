@@ -81,13 +81,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
   .qr{flex-direction:column;text-align:center}
   .qr.hide-mobile{display:none}
 }
-@media (prefers-reduced-motion:reduce){.phone video{display:none}.phone{background:center/cover no-repeat url(assets/poster-en.jpg)}}
+@media (prefers-reduced-motion:reduce){.phone video{display:none}.phone{background:center/cover no-repeat var(--poster,url(assets/poster-en.jpg))}}
 </style>
 </head>
 <body>
 <div class="wrap">
 <header>
-  <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="36" height="36">PokeScan</a>
+  <a class="brand" href="./"><img data-img="logo" src="assets/icon-192.png" alt="" width="36" height="36">PokeScan</a>
   <div class="lang" role="group" aria-label="Language">
     <button type="button" data-lang="en" aria-pressed="true">EN</button>
     <button type="button" data-lang="pt" aria-pressed="false">PT</button>
@@ -101,22 +101,22 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     <p class="lead" data-i18n="lead">Point your phone at a trading card and PokeScan finds it and shows its market price in seconds. Scan a whole stack and see the total.</p>
     <div class="stores">
       <a class="store play" id="play" href="https://play.google.com/store/apps/details?id=com.qrreader.hscutari.qrcodereader&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb">
-        <img id="play-badge" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="242" height="82">
+        <img id="play-badge" data-img="playBadge" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="242" height="82">
       </a>
       <span class="store" id="ios">
-        <span class="soon"><img id="ios-badge" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></span>
+        <span class="soon"><img id="ios-badge" data-img="appStoreBadge" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></span>
         <span class="soon-tag" data-i18n="soon">Coming soon</span>
       </span>
     </div>
     <p class="fine" data-i18n="fine">Free. No scan limits. No account needed.</p>
   </div>
   <div class="stage">
-    <img class="fan c1" src="assets/card-tide-pup.svg" alt="" width="250" height="350">
-    <img class="fan c2" src="assets/card-sprout-hog.svg" alt="" width="250" height="350">
-    <img class="fan c3" src="assets/card-volt-jelly.svg" alt="" width="250" height="350">
-    <img class="fan c4" src="assets/card-ember-fox.svg" alt="" width="250" height="350">
+    <img class="fan c1" data-img="cardTopLeft" src="assets/card-tide-pup.svg" alt="" width="250" height="350">
+    <img class="fan c2" data-img="cardTopRight" src="assets/card-sprout-hog.svg" alt="" width="250" height="350">
+    <img class="fan c3" data-img="cardBottomLeft" src="assets/card-volt-jelly.svg" alt="" width="250" height="350">
+    <img class="fan c4" data-img="cardBottomRight" src="assets/card-ember-fox.svg" alt="" width="250" height="350">
     <div class="phone">
-    <video id="clip" autoplay muted loop playsinline preload="metadata" poster="assets/poster-en.jpg" aria-label="Animation of the app scanning two cards and showing their prices">
+    <video id="clip" data-src="assets/scanner-en.mp4" autoplay muted loop playsinline preload="metadata" poster="assets/poster-en.jpg" aria-label="Animation of the app scanning two cards and showing their prices">
       <source src="assets/scanner-en.mp4" type="video/mp4">
     </video>
   </div>
@@ -124,22 +124,22 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 </section>
 
 <ul class="features">
-  <li><img src="assets/creatures/ember-fox.svg" alt="" width="64" height="64"><b data-i18n="f1t">Instant scan</b><p data-i18n="f1">Hold the card in front of the camera. It is detected automatically, no button to press.</p></li>
-  <li><img src="assets/creatures/tide-pup.svg" alt="" width="64" height="64"><b data-i18n="f2t">Market prices</b><p data-i18n="f2">See the market, low and high price for each card, so you know what your binder is worth.</p></li>
-  <li><img src="assets/creatures/volt-jelly.svg" alt="" width="64" height="64"><b data-i18n="f3t">Scan a stack</b><p data-i18n="f3">Add card after card to a batch and get the total value of the whole pile.</p></li>
+  <li><img data-img="feature1" src="assets/creatures/ember-fox.svg" alt="" width="64" height="64"><b data-i18n="f1t">Instant scan</b><p data-i18n="f1">Hold the card in front of the camera. It is detected automatically, no button to press.</p></li>
+  <li><img data-img="feature2" src="assets/creatures/tide-pup.svg" alt="" width="64" height="64"><b data-i18n="f2t">Market prices</b><p data-i18n="f2">See the market, low and high price for each card, so you know what your binder is worth.</p></li>
+  <li><img data-img="feature3" src="assets/creatures/volt-jelly.svg" alt="" width="64" height="64"><b data-i18n="f3t">Scan a stack</b><p data-i18n="f3">Add card after card to a batch and get the total value of the whole pile.</p></li>
 </ul>
 
 <section class="shots" aria-labelledby="shots-title">
   <h2 id="shots-title" data-i18n="st">See it in the app</h2>
   <p data-i18n="sp">Every card with its picture, set and market price.</p>
   <div class="row">
-    <img id="shot1" src="assets/shot-en-US-phone-01.jpg" alt="Card detail screen with the market, low and high price" width="540" height="960" loading="lazy">
-    <img id="shot2" src="assets/shot-en-US-phone-02.jpg" alt="Search results with a price under each card" width="540" height="960" loading="lazy">
+    <img id="shot1" data-img="screenshot1" src="assets/shot-en-US-phone-01.jpg" alt="Card detail screen with the market, low and high price" width="540" height="960" loading="lazy">
+    <img id="shot2" data-img="screenshot2" src="assets/shot-en-US-phone-02.jpg" alt="Search results with a price under each card" width="540" height="960" loading="lazy">
   </div>
 </section>
 
 <section class="qr hide-mobile" aria-labelledby="qr-title">
-  <img src="assets/qr.png" alt="QR code for this page" width="132" height="132">
+  <img data-img="qr" src="assets/qr.png" alt="QR code for this page" width="132" height="132">
   <div>
     <h2 id="qr-title" data-i18n="qrt">On a computer?</h2>
     <p data-i18n="qr">Scan this code with your phone camera to open this page and get the app.</p>
@@ -158,6 +158,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 </footer>
 </div>
 
+<script src="images.js"></script>
 <script>
 (function(){
   var PLAY_ID='com.qrreader.hscutari.qrcodereader';
@@ -190,6 +191,20 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
   var q=new URLSearchParams(location.search);
   var src=(q.get('src')||q.get('utm_source')||'landing').replace(/[^\w.-]/g,'').slice(0,40)||'landing';
 
+  var IMG=window.POKESCAN_IMAGES||{};
+  function pick(v,lang){return (v&&typeof v==='object')?(v[lang]||v.en||''):(v||'');}
+  function setImages(lang){
+    document.querySelectorAll('img[data-img]').forEach(function(im){
+      var k=im.dataset.img; if(!(k in IMG))return;
+      var u=pick(IMG[k],lang);
+      if(!u){im.hidden=true;return;}
+      im.hidden=false; if(im.getAttribute('src')!==u)im.src=u;
+    });
+    var v=document.getElementById('clip'),vs=pick(IMG.heroVideo,lang),ps=pick(IMG.heroPoster,lang);
+    if(ps){v.poster=ps;document.querySelector('.phone').style.setProperty('--poster','url("'+ps+'")');}
+    if(vs&&v.dataset.src!==vs){v.dataset.src=vs;v.querySelector('source').src=vs;v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}
+  }
+
   function apply(lang){
     var d=lang==='pt'?T.pt:EN;
     document.documentElement.lang=lang==='pt'?'pt-BR':'en';
@@ -197,18 +212,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     document.querySelectorAll('[data-i18n]').forEach(function(e){e.textContent=d[e.dataset.i18n]});
     document.querySelectorAll('[data-i18n-html]').forEach(function(e){e.innerHTML=d[e.dataset.i18nHtml]});
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
-    var pb=document.getElementById('play-badge');
-    pb.src='https://play.google.com/intl/en_us/badges/static/images/badges/'+(lang==='pt'?'pt-br':'en')+'_badge_web_generic.png';
-    pb.alt=d.playAlt;
-    var ib=document.getElementById('ios-badge');
-    ib.src='https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/'+(lang==='pt'?'pt-br':'en-us');
-    ib.alt=d.iosAlt;
+    document.getElementById('play-badge').alt=d.playAlt;
+    document.getElementById('ios-badge').alt=d.iosAlt;
     document.getElementById('play').href='https://play.google.com/store/apps/details?id='+PLAY_ID+
       '&hl='+(lang==='pt'?'pt_BR':'en')+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=web&utm_campaign=landing');
-    var sl=lang==='pt'?'pt-BR':'en-US';
-    ['1','2'].forEach(function(n){var im=document.getElementById('shot'+n);im.src='assets/shot-'+sl+'-phone-0'+n+'.jpg';im.alt=d['shot'+n];});
-    var v=document.getElementById('clip'),f=lang==='pt'?'pt':'en';
-    if(v.dataset.l!==f){v.dataset.l=f;v.poster='assets/poster-'+f+'.jpg';v.querySelector('source').src='assets/scanner-'+f+'.mp4';v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}
+    ['1','2'].forEach(function(n){document.getElementById('shot'+n).alt=d['shot'+n];});
+    setImages(lang);
   }
 
   if(APP_STORE_URL){
