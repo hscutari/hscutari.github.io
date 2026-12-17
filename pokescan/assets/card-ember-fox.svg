@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 350" width="250" height="350"><title>Ember Fox (made-up card)</title>
+<rect x="2" y="2" width="246" height="346" rx="16" fill="#FFC93C"/>
+<rect x="12" y="12" width="226" height="326" rx="10" fill="#FFE2B8"/>
+<text x="24" y="40" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="20" fill="#2a2140">Ember Fox</text>
+<text x="226" y="40" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="16" fill="#E0314B">60 HP</text>
+<rect x="22" y="52" width="206" height="150" rx="6" fill="#FF7A3D" opacity=".9"/>
+<circle cx="125" cy="127" r="64" fill="#fff" opacity=".22"/>
+<svg x="47" y="49" width="156" height="156" viewBox="0 0 200 200">
+<path d="M150 150c30-10 40-45 22-75-4 20-14 28-22 30 6-18 0-36-14-46 2 22-8 34-20 40" fill="#FFB020"/>
+<path d="M150 150c18-8 24-30 14-50-4 12-10 18-18 20 2-10 0-20-8-26 0 14-6 22-14 26" fill="#FF5A36"/>
+<ellipse cx="100" cy="150" rx="46" ry="32" fill="#FF7A3D"/>
+<ellipse cx="100" cy="160" rx="26" ry="18" fill="#FFE6C9"/>
+<path d="M58 70 50 28l34 26zM142 70l8-42-34 26z" fill="#FF7A3D"/>
+<path d="M62 62 58 40l16 14zM138 62l4-22-16 14z" fill="#3A1A2E"/>
+<circle cx="100" cy="88" r="44" fill="#FF8A45"/>
+<path d="M64 100c10 20 62 20 72 0-6 22-66 22-72 0z" fill="#FFE6C9"/>
+<ellipse cx="100" cy="108" rx="30" ry="18" fill="#FFE6C9"/>
+<circle cx="82" cy="84" r="9" fill="#1C1033"/><circle cx="118" cy="84" r="9" fill="#1C1033"/>
+<circle cx="85" cy="81" r="3" fill="#fff"/><circle cx="121" cy="81" r="3" fill="#fff"/>
+<ellipse cx="100" cy="100" rx="5" ry="3.5" fill="#1C1033"/>
+<path d="M92 108q8 6 16 0" fill="none" stroke="#1C1033" stroke-width="3" stroke-linecap="round"/>
+<circle cx="70" cy="100" r="6" fill="#FF5A7A" opacity=".5"/><circle cx="130" cy="100" r="6" fill="#FF5A7A" opacity=".5"/>
+<ellipse cx="80" cy="178" rx="12" ry="7" fill="#C94A22"/><ellipse cx="120" cy="178" rx="12" ry="7" fill="#C94A22"/>
+</svg>
+<rect x="22" y="52" width="206" height="150" rx="6" fill="none" stroke="#FFC93C" stroke-width="4"/>
+<circle cx="34" cy="236" r="8" fill="#FF7A3D"/><text x="50" y="241" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="15" fill="#2a2140">Quick Strike</text><text x="224" y="242" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18" fill="#2a2140">20</text><line x1="26" y1="254" x2="224" y2="254" stroke="#2a2140" stroke-opacity=".15" stroke-width="2"/><circle cx="34" cy="280" r="8" fill="#FF7A3D"/><text x="50" y="285" font-family="Inter,system-ui,sans-serif" font-weight="700" font-size="15" fill="#2a2140">Flame Tail</text><text x="224" y="286" text-anchor="end" font-family="Inter,system-ui,sans-serif" font-weight="800" font-size="18" fill="#2a2140">50</text><line x1="26" y1="298" x2="224" y2="298" stroke="#2a2140" stroke-opacity=".15" stroke-width="2"/>
+<text x="24" y="328" font-family="Inter,system-ui,sans-serif" font-size="11" fill="#2a2140" fill-opacity=".6">012/198</text>
+</svg>
