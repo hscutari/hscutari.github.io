@@ -20,9 +20,11 @@ window.POKESCAN_IMAGES = {
     en: "https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png",
     pt: "https://play.google.com/intl/en_us/badges/static/images/badges/pt-br_badge_web_generic.png"
   },
+  // Apple's official black badge, stored with the page (Apple's old badge
+  // badge link at tools.applemarketingtools.com showed as broken in Dec 2026).
   appStoreBadge: {
-    en: "https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us",
-    pt: "https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/pt-br"
+    en: "assets/badges/app-store-en.svg",
+    pt: "assets/badges/app-store-en.svg"
   },
 
   // Animation inside the phone in the hero (MP4, portrait 9:16, about 540 x 960)
