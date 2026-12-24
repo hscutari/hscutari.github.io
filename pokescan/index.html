@@ -51,11 +51,11 @@ h1 span{color:var(--cyan)}
 .stage .phone{position:relative;z-index:2;width:100%}
 /* Card slots: any image (SVG, PNG, JPG, WebP) is shown as a 5:7 trading card with rounded corners.
    object-fit:cover fills the card without stretching; a picture with another shape is trimmed at the edges. */
-.fan{position:absolute;width:46%;height:auto;aspect-ratio:5/7;object-fit:cover;border-radius:6.4%/4.6%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.45));z-index:1}
-.fan.c1{left:-34%;top:8%;transform:rotate(-14deg)}
-.fan.c2{right:-34%;top:14%;transform:rotate(12deg)}
-.fan.c3{left:-26%;bottom:4%;transform:rotate(-6deg);z-index:3;width:40%}
-.fan.c4{right:-24%;bottom:-2%;transform:rotate(9deg);z-index:3;width:40%}
+.fan{position:absolute;width:60%;height:auto;aspect-ratio:5/7;object-fit:cover;border-radius:6.4%/4.6%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.45));z-index:1}
+.fan.c1{left:-44%;top:4%;transform:rotate(-14deg)}
+.fan.c2{right:-44%;top:10%;transform:rotate(12deg)}
+.fan.c3{left:-36%;bottom:2%;transform:rotate(-6deg);z-index:3;width:56%}
+.fan.c4{right:-34%;bottom:-4%;transform:rotate(9deg);z-index:3;width:56%}
 .features li img{width:64px;height:64px;display:block;margin-bottom:8px}
 .shots{margin:56px 0 0;text-align:center}
 .shots h2{font-size:1.6rem;margin:0 0 6px}
@@ -81,7 +81,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 .consent button.primary{background:#5B1EFF;border-color:#5B1EFF;color:#fff}
 @media (max-width:760px){
   .stage{margin:0 auto;width:min(240px,52vw)}
-  .fan{width:40%}.fan.c1{left:-30%}.fan.c2{right:-30%}.fan.c3{left:-28%;width:36%}.fan.c4{right:-28%;width:36%}
+  .fan{width:50%}.fan.c1{left:-34%}.fan.c2{right:-34%}.fan.c3{left:-32%;width:47%}.fan.c4{right:-32%;width:47%}
   .shots .row{gap:10px}
   .hero{grid-template-columns:1fr;gap:28px;padding-top:24px;text-align:center}
   .lead{margin-left:auto;margin-right:auto}
