@@ -32,11 +32,13 @@ window.POKESCAN_IMAGES = {
   // Still picture shown before the video plays, and when motion is turned off (9:16)
   heroPoster: { en: "assets/poster-en.jpg", pt: "assets/poster-pt.jpg" },
 
-  // The four cards fanned around the phone (portrait 5:7, about 250 x 350)
+  // The four cards fanned around the phone. Any format works. Best: portrait
+  // 5:7 (for example 250 x 350 or 500 x 700). Other shapes are trimmed to fit,
+  // never stretched, and corners are rounded automatically.
   cardTopLeft:     "assets/card-tide-pup.svg",
   cardTopRight:    "assets/card-sprout-hog.svg",
   cardBottomLeft:  "assets/card-volt-jelly.svg",
-  cardBottomRight: "assets/card-ember-fox.svg",
+  cardBottomRight: "assets/rayquaza.jpeg",
 
   // Small pictures on top of the three feature boxes (square, about 128 x 128)
   feature1: "assets/creatures/ember-fox.svg",
