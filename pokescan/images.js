@@ -24,7 +24,7 @@ window.POKESCAN_IMAGES = {
   // badge link at tools.applemarketingtools.com showed as broken in Dec 2026).
   appStoreBadge: {
     en: "assets/badges/app-store-en.svg",
-    pt: "assets/badges/app-store-en.svg"
+    pt: "assets/badges/app-store-pt.svg"
   },
 
   // Animation inside the phone in the hero (MP4, portrait 9:16, about 540 x 960)
