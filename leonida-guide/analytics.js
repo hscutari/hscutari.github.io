@@ -8,7 +8,7 @@
  * While it is "" nothing is loaded, no consent question is shown and nothing
  * is sent anywhere.
  */
-window.LEONIDA_FIREBASE_MEASUREMENT_ID = "";
+window.LEONIDA_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
 
 /*
  * How it works once the ID is set:
