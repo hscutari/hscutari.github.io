@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leonida Guide – Unofficial GTA 6 map and cheats</title>
+<meta name="description" content="An unofficial GTA 6 guide for your phone: an offline map of Leonida, cheats with the buttons drawn out, cars, weapons and missions. Free on Android, iPhone soon.">
+<link rel="canonical" href="https://hscutari.github.io/leonida-guide/">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="theme-color" content="#2F1259">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Leonida Guide">
+<meta property="og:title" content="Leonida Guide – All of Leonida in your pocket">
+<meta property="og:description" content="Unofficial GTA 6 guide: offline map, cheats, cars, weapons and missions.">
+<meta property="og:url" content="https://hscutari.github.io/leonida-guide/">
+<meta property="og:image" content="https://hscutari.github.io/leonida-guide/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:Unbounded;font-weight:200 900;font-display:swap;src:url(assets/fonts/unbounded.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter.woff2) format("woff2")}
+:root{color-scheme:light;--ink:#0D1021;--plum:#2B1840;--cream:#FFF3DF;--sand:#F6EBD6;--teal:#0B6F75;--mango:#FFC15E;--coral:#FF6F59;--pink:#FF3D8B;
+  --disp:Unbounded,"Arial Black",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--ink)}
+body{margin:0;overflow-x:clip;background:var(--cream);color:var(--plum);font:17px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{max-width:100%;display:block}
+h1,h2,.brand,.count b{font-family:var(--disp);line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.65rem,3.4vw,2.6rem);font-weight:800}
+p{margin:0}
+.in{max-width:1180px;margin:0 auto;padding-inline:clamp(16px,5vw,72px)}
+:focus-visible{outline:3px solid var(--mango);outline-offset:3px;border-radius:8px}
+
+/* Hero: the app icon's sunset, with the phone standing at the waterline */
+.top{position:relative;isolation:isolate;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#2F1259 0%,#6A1F73 30%,#C52A78 56%,#FF5F66 78%,#FFB45C 100%)}
+.top::before{content:"";position:absolute;inset:0;z-index:-3;background:linear-gradient(90deg,rgba(47,18,89,.62),rgba(47,18,89,.4) 38%,transparent 62%)}
+.sea{position:absolute;left:0;right:0;bottom:0;height:var(--sea);z-index:-1;background:linear-gradient(180deg,#0FA3A3,#0B6F75)}
+.skyline{position:absolute;left:0;right:0;bottom:var(--sea);height:clamp(110px,15vw,210px);z-index:-2;background:url(assets/skyline.svg) 50% 100%/auto 100% repeat-x}
+.top{--sea:104px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:20px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.05rem;color:#fff;text-decoration:none}
+.brand img{width:44px;height:44px;border-radius:11px}
+.lang{display:flex;gap:4px}
+.lang button{background:none;border:0;border-radius:999px;color:#fff;font:600 .95rem/1 Inter,system-ui,sans-serif;min-width:48px;min-height:44px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--cream);color:var(--plum)}
+.hero{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:32px;padding-top:28px}
+.copy{align-self:center;padding-bottom:calc(var(--sea) + 90px)}
+h1{font-size:clamp(2.3rem,4.7vw,3.7rem);font-weight:900}
+.lead{font-size:1.2rem;margin:20px 0 28px;max-width:32rem;color:#fff}
+.stores{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.store{position:relative;display:block;border-radius:9px}
+.store img{height:56px;width:auto;max-width:none}
+.soon img{opacity:.75;filter:grayscale(1)}
+.soon span{position:absolute;top:-12px;right:-8px;background:var(--mango);color:var(--plum);font:700 .8rem/1 Inter,sans-serif;padding:5px 9px;border-radius:999px}
+.perks{display:flex;flex-wrap:wrap;gap:6px 0;margin:24px 0 0;padding:0;list-style:none;font-weight:600}
+.perks li:not(:last-child)::after{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--mango);margin:0 12px;vertical-align:.2em}
+.stage{position:relative;justify-self:center;align-self:end;width:min(310px,70vw);padding-bottom:34px}
+.sun{position:absolute;left:50%;bottom:calc(var(--sea) - 0px);width:560px;height:560px;margin-left:-280px;z-index:-3;border-radius:50%;
+  background:radial-gradient(circle,#FFE9AE 0 30%,#FFC15E 62%,rgba(255,193,94,.35) 66%,rgba(255,193,94,0) 71%);transform:translateY(26%)}
+.palm{position:absolute;max-width:none;height:auto;z-index:-1;transform-origin:60% 100%}
+.palm.tall{width:540px;right:-320px;bottom:92px}
+.palm.short{width:440px;left:-262px;bottom:92px}
+.isle{position:absolute;left:50%;bottom:calc(var(--sea) - 26px);width:860px;height:44px;margin-left:-430px;z-index:-1}
+.phone{position:relative;display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:32px;border:5px solid var(--sand);background:var(--ink);box-shadow:0 26px 60px rgba(13,16,33,.5)}
+.glint{position:absolute;left:50%;bottom:0;width:520px;height:var(--sea);margin-left:-260px;z-index:-1}
+
+/* What is inside: carries the sea on */
+.inside{background:linear-gradient(180deg,#0B6F75,#0D3F50);color:#fff;padding:38px 0 46px}
+.count{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px;margin:0;padding:0;list-style:none}
+.count b{display:block;font-size:clamp(1.7rem,3vw,2.5rem);font-weight:800;color:var(--mango)}
+
+.row{padding:clamp(56px,8vw,104px) 0}
+.row .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,7vw,96px);align-items:center}
+.row p{margin-top:16px;font-size:1.1rem;max-width:33rem}
+.row .phone{width:min(300px,72vw);margin:0 auto}
+.night{background:var(--ink);color:var(--sand)}
+.sunset{background:linear-gradient(120deg,var(--coral),var(--mango))}
+.sunset .phone,.cream .phone{border-color:var(--plum)}
+.note{font-size:.95rem!important;color:#b9b3c9}
+.pad{background:#171B33;border-radius:26px;padding:clamp(20px,3.4vw,40px)}
+.pad strong{font:800 clamp(1.7rem,3.6vw,2.7rem)/1.1 var(--disp);color:#fff;letter-spacing:-.02em}
+.pad p{margin-top:8px}
+.keys{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(5px,.8vw,10px);margin:24px 0 20px;padding:0;list-style:none}
+.keys li{aspect-ratio:1;border-radius:24%;background:var(--sand);display:grid;place-items:center}
+.keys svg{width:56%;fill:var(--ink)}
+.r{transform:rotate(90deg)}.d{transform:rotate(180deg)}.l{transform:rotate(-90deg)}
+@media (prefers-reduced-motion:no-preference){
+  .keys li{animation:press 6s calc(var(--i)*.38s) infinite}
+  .palm{animation:sway 9s ease-in-out infinite alternate}
+  .palm.short{animation-duration:7s}
+}
+@keyframes press{0%,7%,100%{background:var(--sand);transform:none}2.5%{background:var(--mango);transform:scale(.88)}}
+@keyframes sway{from{transform:rotate(-.7deg)}to{transform:rotate(1deg)}}
+
+.more{background:var(--plum);color:var(--sand);padding:clamp(56px,8vw,96px) 0 0;overflow:hidden}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,52px);margin-top:40px}
+.trio div{display:flex;flex-direction:column}
+.trio h3{font:700 1.2rem/1.25 var(--disp);margin:0;color:#fff}
+.trio p{margin:10px 0 28px}
+.trio .crop{margin-top:auto;height:360px;overflow:hidden}
+.trio .phone{border-radius:28px;max-width:300px;margin:0 auto}
+
+.get{background:var(--cream);padding:64px 0}
+.qr{display:flex;gap:32px;align-items:center}
+.qr img{width:168px;height:168px;border-radius:16px;flex:none}
+.qr p{margin-top:10px;max-width:32rem}
+footer{background:var(--ink);color:#c9c3d6;padding:34px 0 48px;font-size:.92rem}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:12px}
+footer a{color:var(--mango)}
+footer nav a{padding:10px 0}
+footer p{max-width:58rem;margin-top:10px}
+#privacy-choices{display:none}.has-analytics #privacy-choices{display:inline}
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:0 auto;background:var(--cream);color:var(--plum);border-radius:18px;padding:16px 18px;box-shadow:0 10px 40px rgba(13,16,33,.55);font-size:.95rem}
+.consent-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end;margin-top:12px}
+.consent-actions a{color:var(--teal);margin-right:auto}
+.consent button{font:600 .95rem/1 Inter,system-ui,sans-serif;border-radius:999px;min-height:44px;padding:0 18px;border:2px solid var(--plum);background:none;color:var(--plum);cursor:pointer}
+.consent button:last-child{background:var(--plum);color:#fff}
+
+@media (max-width:1000px){.palm.short{left:-215px;width:330px}.stage{width:min(270px,70vw)}.copy{padding-right:24px}.store img{height:48px}.sun{width:430px;height:430px;margin-left:-215px}}
+@media (max-width:760px){
+  .top{--sea:80px}
+  .top::before{background:linear-gradient(180deg,rgba(47,18,89,.5),rgba(47,18,89,.45) 45%,transparent 60%)}
+  .top{background:linear-gradient(180deg,#2F1259 0%,#6A1F73 34%,#C52A78 60%,#FF5F66 80%,#FFB45C 100%)}
+  .hero{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:36px}
+  .copy{padding:0}
+  .lead{font-size:1.1rem}
+  .perks{font-size:.95rem}.perks li::after{margin:0 8px!important}
+  .stage{width:min(250px,64vw)}
+  .sun{width:440px;height:440px;margin-left:-220px}
+  .palm.tall{width:360px;right:-205px;bottom:68px}.palm.short{width:270px;left:-150px;bottom:68px}
+  .isle{width:560px;margin-left:-280px;height:30px;bottom:calc(var(--sea) - 18px)}.stores{gap:12px}
+  .count{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 14px}
+  .row .in{grid-template-columns:minmax(0,1fr);gap:36px}
+  .row .art{order:2}
+  .trio{grid-template-columns:minmax(0,1fr);gap:44px}
+  .trio .crop{height:300px}
+  .get{display:none}
+}
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="skyline"></div>
+  <div class="sea"></div>
+  <div class="in">
+  <header>
+    <a class="brand" href="./" data-track="logo"><img src="assets/icon-192.png" alt="" width="44" height="44">Leonida Guide</a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" data-track="lang_en" aria-pressed="true" aria-label="English">EN</button>
+      <button type="button" data-lang="pt" data-track="lang_pt" aria-pressed="false" aria-label="Português">PT</button>
+    </div>
+  </header>
+  <main class="hero">
+    <div class="copy">
+      <h1 data-i18n="h1">All of Leonida in your pocket</h1>
+      <p class="lead" data-i18n="lead">An unofficial GTA 6 guide for your phone. Find places on the map, look up cheats and compare cars and weapons while you play.</p>
+      <div class="stores">
+        <a class="store play" id="play" data-track="play" href="https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlanding">
+          <img src="assets/badges/google-play-en.png" data-pt="assets/badges/google-play-pt.png" alt="Get it on Google Play" data-pt-alt="Disponível no Google Play" width="564" height="168">
+        </a>
+        <span class="store soon" id="ios" data-track="appstore_soon">
+          <img id="ios-badge" src="assets/badges/app-store-en.svg" data-pt="assets/badges/app-store-pt.svg" alt="Download on the App Store" data-pt-alt="Baixar na App Store" width="168" height="56">
+          <span data-i18n="soon">Coming soon</span>
+        </span>
+      </div>
+      <ul class="perks"><li data-i18n="p1">Free</li><li data-i18n="p2">Map works offline</li><li data-i18n="p3">No account</li></ul>
+    </div>
+    <div class="stage">
+      <div class="sun"></div>
+      <svg class="glint" viewBox="0 0 520 100" preserveAspectRatio="none" aria-hidden="true"><g fill="#FFC15E" opacity=".75"><rect x="20" y="12" width="480" height="5" rx="2.5"/><rect x="70" y="30" width="380" height="5" rx="2.5"/><rect x="50" y="48" width="420" height="4" rx="2"/><rect x="120" y="66" width="280" height="4" rx="2"/><rect x="170" y="84" width="180" height="3" rx="1.5"/></g></svg>
+      <svg class="isle" viewBox="0 0 860 44" preserveAspectRatio="none" aria-hidden="true"><path fill="#2B1840" d="M0 34C60 20 90 4 170 4S300 26 430 26 590 0 690 0s120 22 170 34C700 46 160 46 0 34Z"/></svg>
+      <img class="palm tall" src="assets/palm-tall.svg" alt="" width="620" height="900">
+      <img class="palm short" src="assets/palm-short.svg" alt="" width="620" height="720">
+      <img class="phone" src="assets/shot-map-en.webp" data-pt="assets/shot-map-pt.webp" alt="The app's map of Vice City with pins for places and shops" data-pt-alt="O mapa de Vice City no app, com pinos de lugares e lojas" width="720" height="1280">
+    </div>
+  </main>
+  </div>
+</div>
+
+<section class="inside" aria-label="In the guide" data-i18n-label="inside"><div class="in">
+  <ul class="count">
+    <li><b>432</b><span data-i18n="c1">places</span></li>
+    <li><b>62</b><span data-i18n="c2">cheats</span></li>
+    <li><b>554</b><span data-i18n="c3">vehicles</span></li>
+    <li><b>203</b><span data-i18n="c4">weapons</span></li>
+    <li><b>132</b><span data-i18n="c5">missions</span></li>
+    <li><b>80</b><span data-i18n="c6">secrets</span></li>
+  </ul>
+</div></section>
+
+<section class="row night"><div class="in">
+  <div>
+    <h2 data-i18n="t1">Cheats you can read mid-chase</h2>
+    <p data-i18n="d1">Each cheat shows its buttons in order, drawn large for PlayStation or Xbox. Tap the heart to keep your favorites close.</p>
+    <p class="note" data-i18n="n1">Cheats turn off achievements for that session.</p>
+  </div>
+  <div class="pad">
+    <strong>$250,000</strong>
+    <p data-i18n="cash">Instantly gives you $250,000.</p>
+    <ol class="keys" id="keys" role="img" aria-label="Up, right, down, left, up, left, down, right" data-i18n-label="keys"></ol>
+    <p class="note" data-i18n="src">Data: MetaForge (metaforge.app)</p>
+  </div>
+</div></section>
+
+<section class="row cream"><div class="in">
+  <div class="art"><img class="phone" src="assets/shot-secrets-en.webp" data-pt="assets/shot-secrets-pt.webp" alt="The map with the Secrets layer switched on" data-pt-alt="O mapa com a camada de Segredos ligada" width="720" height="1280" loading="lazy"></div>
+  <div>
+    <h2 data-i18n="t2">Turn on the secrets</h2>
+    <p data-i18n="d2">One tap adds hidden collectibles and Easter eggs to the map. Mark each one as found and hide the ones you already have.</p>
+    <p data-i18n="d2b">The street map is stored in the app, so it opens with no signal.</p>
+  </div>
+</div></section>
+
+<section class="row sunset"><div class="in">
+  <div>
+    <h2 data-i18n="t3">Compare before you spend</h2>
+    <p data-i18n="d3">Put up to four cars or weapons side by side. The best number in each row is highlighted, with the price at the top.</p>
+  </div>
+  <div class="art"><img class="phone" src="assets/shot-compare-en.webp" data-pt="assets/shot-compare-pt.webp" alt="Two sports cars compared by top speed, acceleration and handling" data-pt-alt="Dois carros esportivos comparados por velocidade, aceleração e direção" width="720" height="1280" loading="lazy"></div>
+</div></section>
+
+<section class="more"><div class="in">
+  <h2 data-i18n="t4">And the rest of the guide</h2>
+  <div class="trio">
+    <div><h3 data-i18n="m1">Missions in order</h3><p data-i18n="m1d">Tick them off as you go. Walkthroughs with spoilers stay hidden until you ask.</p>
+      <span class="crop"><img class="phone" src="assets/shot-missions-en.webp" data-pt="assets/shot-missions-pt.webp" alt="Mission list with a progress bar" data-pt-alt="Lista de missões com barra de progresso" width="720" height="1280" loading="lazy"></span></div>
+    <div><h3 data-i18n="m2">Weapon stats</h3><p data-i18n="m2d">Damage, accuracy, handling and range as simple gauges, plus the price.</p>
+      <span class="crop"><img class="phone" src="assets/shot-weapon-en.webp" data-pt="assets/shot-weapon-pt.webp" alt="A rifle's page with four gauges" data-pt-alt="Página de um rifle com quatro medidores" width="720" height="1280" loading="lazy"></span></div>
+    <div><h3 data-i18n="m3">One search for it all</h3><p data-i18n="m3d">Places, missions, vehicles and cheats, all from the home screen.</p>
+      <span class="crop"><img class="phone" src="assets/shot-home-en.webp" data-pt="assets/shot-home-pt.webp" alt="Home screen with search and sections" data-pt-alt="Tela inicial com busca e seções" width="720" height="1280" loading="lazy"></span></div>
+  </div>
+</div></section>
+
+<section class="get"><div class="in qr">
+  <img src="assets/qr.png" alt="QR code for this page" data-pt-alt="Código QR desta página" width="168" height="168">
+  <div>
+    <h2 data-i18n="qrt">Get it on your phone</h2>
+    <p data-i18n="qr">Scan this code with your phone camera to open this page there and install the app.</p>
+  </div>
+</div></section>
+
+<footer><div class="in">
+  <nav>
+    <a href="https://sites.google.com/view/leonida-guide" data-track="privacy" data-i18n="privacy">App privacy policy</a>
+    <a href="privacy/" data-track="privacy_page" data-i18n="privacyPage">This page's privacy</a>
+    <a href="#" id="privacy-choices" data-i18n="choices">Privacy choices</a>
+  </nav>
+  <p data-i18n="legal">Leonida Guide is an unofficial fan app by Henrique Scutari. It is not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive Software, Inc.</p>
+  <p data-i18n="shots">The sunset artwork is our own. In these screenshots, simple shapes stand in for the vehicle and weapon pictures, which the app loads over the internet. The guide text is in English for now.</p>
+  <p><span data-i18n="credits">Vehicles, weapons, missions and cheats: MetaForge. Places: gtadb.org and contributors. Base map: Open GTA 6 Map by fbritoferreira, changed by us. Places and map are under</span> <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>.</p>
+  <p data-i18n="badges">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</p>
+</div></footer>
+
+<script src="analytics.js"></script>
+<script>
+(function(){
+  var PLAY_ID='com.hscutari.leonidaguide';
+  // Set to the App Store URL once the iPhone app is live, e.g. 'https://apps.apple.com/app/id0000000000'
+  var APP_STORE_URL='';
+  // English lives in the HTML above; this is the Portuguese version of the same keys.
+  // Pictures: change src (English) and data-pt (Portuguese) on the <img> itself.
+  var PT={
+    title:'Leonida Guide – Mapa e códigos de GTA 6 (não oficial)',
+    h1:'Leonida inteira no seu bolso',
+    lead:'Um guia não oficial de GTA 6 para o celular. Encontre lugares no mapa, consulte códigos e compare carros e armas enquanto joga.',
+    soon:'Em breve',p1:'Grátis',p2:'Mapa offline',p3:'Sem cadastro',
+    inside:'No guia',c1:'lugares',c2:'códigos',c3:'veículos',c4:'armas',c5:'missões',c6:'segredos',
+    t1:'Códigos fáceis de ler no meio da fuga',
+    d1:'Cada código mostra os botões na ordem, bem grandes, para PlayStation ou Xbox. Toque no coração para guardar os favoritos.',
+    n1:'Os códigos desativam as conquistas naquela sessão.',
+    cash:'Dá $250.000 na hora.',keys:'Cima, direita, baixo, esquerda, cima, esquerda, baixo, direita',src:'Dados: MetaForge (metaforge.app)',
+    t2:'Ligue os segredos',
+    d2:'Um toque mostra no mapa os colecionáveis escondidos e os Easter eggs. Marque cada um como encontrado e esconda os que você já tem.',
+    d2b:'O mapa de ruas fica salvo no app, então abre mesmo sem sinal.',
+    t3:'Compare antes de gastar',
+    d3:'Coloque até quatro carros ou armas lado a lado. O melhor número de cada linha fica destacado, com o preço no topo.',
+    t4:'E o resto do guia',
+    m1:'Missões em ordem',m1d:'Marque conforme avança. Os passo a passos com spoiler ficam escondidos até você pedir.',
+    m2:'Atributos das armas',m2d:'Dano, precisão, manejo e alcance em medidores simples, além do preço.',
+    m3:'Uma busca para tudo',m3d:'Lugares, missões, veículos e códigos, direto da tela inicial.',
+    qrt:'Baixe no seu celular',qr:'Escaneie este código com a câmera do celular para abrir esta página nele e instalar o app.',
+    privacy:'Política de privacidade do app',privacyPage:'Privacidade desta página',choices:'Escolhas de privacidade',
+    legal:'O Leonida Guide é um app de fã, não oficial, feito por Henrique Scutari. Não é afiliado, endossado nem patrocinado pela Rockstar Games ou pela Take-Two Interactive. Grand Theft Auto e GTA são marcas da Take-Two Interactive Software, Inc.',
+    shots:'A arte do pôr do sol é nossa. Nestas capturas de tela, formas simples ficam no lugar das fotos de veículos e armas, que o app carrega pela internet. Os menus do app estão em português; os textos do guia, por enquanto, em inglês.',
+    credits:'Veículos, armas, missões e códigos: MetaForge. Lugares: gtadb.org e colaboradores. Mapa base: Open GTA 6 Map, de fbritoferreira, modificado por nós. Lugares e mapa sob a licença',
+    badges:'Google Play e o logotipo do Google Play são marcas da Google LLC. App Store é uma marca de serviço da Apple Inc.'
+  };
+  function all(s,f){document.querySelectorAll(s).forEach(f)}
+
+  document.getElementById('keys').innerHTML='urdluldr'.split('').map(function(k,i){
+    return '<li style="--i:'+i+'"><svg class="'+k+'" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1 19 10.5H13.5V19H6.5V10.5H1Z"/></svg></li>'}).join('');
+
+  var EN={title:document.title};
+  all('[data-i18n]',function(e){EN[e.dataset.i18n]=e.textContent});
+  all('[data-i18n-label]',function(e){EN[e.dataset.i18nLabel]=e.getAttribute('aria-label')});
+  all('img[data-pt],img[data-pt-alt]',function(e){e.dataset.en=e.getAttribute('src');e.dataset.enAlt=e.alt});
+
+  var q=new URLSearchParams(location.search);
+  var src=(q.get('src')||q.get('utm_source')||'landing').replace(/[^\w.-]/g,'').slice(0,40)||'landing';
+
+  function apply(lang){
+    var pt=lang==='pt',d=pt?PT:EN;
+    document.documentElement.lang=pt?'pt-BR':'en';
+    document.title=d.title;
+    all('[data-i18n]',function(e){e.textContent=d[e.dataset.i18n]});
+    all('[data-i18n-label]',function(e){e.setAttribute('aria-label',d[e.dataset.i18nLabel])});
+    all('img[data-en]',function(e){
+      var u=pt&&e.dataset.pt||e.dataset.en;
+      if(e.getAttribute('src')!==u)e.src=u;
+      e.alt=pt?e.dataset.ptAlt:e.dataset.enAlt;
+    });
+    all('.lang button',function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
+    document.getElementById('play').href='https://play.google.com/store/apps/details?id='+PLAY_ID+
+      '&hl='+(pt?'pt_BR':'en')+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=web&utm_campaign=landing');
+    window.LEONIDA_ANALYTICS.relabel();
+  }
+
+  if(APP_STORE_URL){
+    var a=document.createElement('a');
+    a.className='store';a.id='ios';a.href=APP_STORE_URL;a.dataset.track='appstore';
+    a.appendChild(document.getElementById('ios-badge'));document.getElementById('ios').replaceWith(a);
+  }
+
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  apply(/^pt/i.test(q.get('lang')||saved||navigator.language||'en')?'pt':'en');
+  document.getElementById('privacy-choices').addEventListener('click',function(e){e.preventDefault();window.LEONIDA_ANALYTICS.ask()});
+  all('.lang button',function(b){b.addEventListener('click',function(){
+    try{localStorage.setItem('lang',b.dataset.lang)}catch(e){}apply(b.dataset.lang)})});
+})();
+</script>
+</body>
+</html>
