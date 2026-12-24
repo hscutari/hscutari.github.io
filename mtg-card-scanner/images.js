@@ -8,8 +8,9 @@
  * A slot with { en: ..., pt: ... } shows a different file per language.
  * Leave a slot as "" to hide that picture.
  *
- * The cards are original drawings. Please don't use Wizards of the Coast logos
- * or mana symbols here: their Fan Content Policy doesn't allow it.
+ * The screens are real captures of the Android app (720 px wide WebP), with the
+ * ad strip at the bottom cut off. Please don't add Wizards of the Coast logos or
+ * mana symbols of your own here: their Fan Content Policy doesn't allow it.
  */
 window.MTG_IMAGES = {
   // Small logo at the top left (square)
@@ -19,22 +20,19 @@ window.MTG_IMAGES = {
   playBadge:     { en: "assets/badges/google-play-en.png", pt: "assets/badges/google-play-pt.png" },
   appStoreBadge: { en: "assets/badges/app-store-en.svg",   pt: "assets/badges/app-store-pt.svg" },
 
-  // The card under the scan beam (portrait 5:7)
-  heroCard: "assets/cards/peak.svg",
+  // The phone at the top (whole screen, 9:20): scanning, then the card found.
+  // The green beam in index.html lines up with the scan line in scanCamera; if
+  // you swap that picture, adjust --y in the .stage rules.
+  scanCamera: { en: "assets/screens/scan-en.webp", pt: "assets/screens/scan-pt.webp" },
+  scanFound: { en: "assets/screens/found-en.webp", pt: "assets/screens/found-pt.webp" },
 
-  // The five cards fanned out in the deck section, left to right (portrait 5:7)
-  deckCard1: "assets/cards/keep.svg",
-  deckCard2: "assets/cards/tide.svg",
-  deckCard3: "assets/cards/vale.svg",
-  deckCard4: "assets/cards/peak.svg",
-  deckCard5: "assets/cards/grove.svg",
+  // "From the table to your deck"
+  screenDeck: { en: "assets/screens/deck-en.webp", pt: "assets/screens/deck-pt.webp" },
+  screenCard: { en: "assets/screens/card-en.webp", pt: "assets/screens/card-pt.webp" },
 
-  // "See it in the app" (portrait phone screenshots). The section stays hidden
-  // while this list is empty. One entry looks like this:
-  //   { en: "assets/shot-1-en.jpg", pt: "assets/shot-1-pt.jpg",
-  //     alt: { en: "What it shows", pt: "O que mostra" } },
-  screenshots: [
-  ],
+  // "Look up any card"
+  screenSearch: { en: "assets/screens/search-en.webp", pt: "assets/screens/search-pt.webp" },
+  screenSet: { en: "assets/screens/set-en.webp", pt: "assets/screens/set-pt.webp" },
 
   // QR code shown to computer visitors (opens this page with ?src=qr)
   qr: "assets/qr.svg"
