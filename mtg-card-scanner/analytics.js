@@ -5,11 +5,11 @@
  * THE ONE SETTING: the Measurement ID ("G-XXXXXXXXXX"). While it is "" nothing
  * is loaded, no consent question is shown and nothing is sent anywhere.
  *
- * To switch it on, use the ID that is in pokescan/analytics.js. All app pages
- * on this site share one Firebase web app; reports tell them apart by page
+ * It is the same ID as in pokescan/analytics.js: all app pages
+ * on this site share one Firebase web app, and reports tell them apart by page
  * path (/mtg-card-scanner/).
  */
-window.MTG_FIREBASE_MEASUREMENT_ID = "";
+window.MTG_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
 
 /*
  * How it works once the ID is set:
