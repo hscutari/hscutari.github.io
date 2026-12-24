@@ -35,9 +35,9 @@ window.POKESCAN_IMAGES = {
   // The four cards fanned around the phone. Any format works. Best: portrait
   // 5:7 (for example 250 x 350 or 500 x 700). Other shapes are trimmed to fit,
   // never stretched, and corners are rounded automatically.
-  cardTopLeft:     "assets/card-tide-pup.svg",
-  cardTopRight:    "assets/card-sprout-hog.svg",
-  cardBottomLeft:  "assets/card-volt-jelly.svg",
+  cardTopLeft:     "assets/blastoise.jpg",
+  cardTopRight:    "assets/zapdos.webp",
+  cardBottomLeft:  "assets/gengar.jpg",
   cardBottomRight: "assets/rayquaza.jpeg",
 
   // Small pictures on top of the three feature boxes (square, about 128 x 128)
