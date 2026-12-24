@@ -70,6 +70,13 @@ h1 span{color:var(--cyan)}
 .qr p{margin:0;color:var(--muted)}
 footer{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
+#privacy-choices{display:none}.has-analytics #privacy-choices{display:inline}
+.consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:0 auto;background:#fff;color:#1c1b1f;border-radius:16px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.45);font-size:.95rem}
+.consent p{margin:0 0 12px}
+.consent-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:flex-end}
+.consent-actions a{color:#3a5bc7;margin-right:auto}
+.consent button{font:600 .95rem/1 system-ui,sans-serif;border-radius:999px;padding:10px 16px;border:1px solid #c9c2e8;background:#fff;color:#1c1b1f;cursor:pointer}
+.consent button.primary{background:#5B1EFF;border-color:#5B1EFF;color:#fff}
 @media (max-width:760px){
   .stage{margin:0 auto;width:min(240px,52vw)}
   .fan{width:40%}.fan.c1{left:-30%}.fan.c2{right:-30%}.fan.c3{left:-28%;width:36%}.fan.c4{right:-28%;width:36%}
@@ -87,10 +94,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 <body>
 <div class="wrap">
 <header>
-  <a class="brand" href="./"><img data-img="logo" src="assets/icon-192.png" alt="" width="36" height="36">PokeScan</a>
+  <a class="brand" href="./" data-track="logo"><img data-img="logo" src="assets/icon-192.png" alt="" width="36" height="36">PokeScan</a>
   <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="en" aria-pressed="true">EN</button>
-    <button type="button" data-lang="pt" aria-pressed="false">PT</button>
+    <button type="button" data-lang="en" data-track="lang_en" aria-pressed="true">EN</button>
+    <button type="button" data-lang="pt" data-track="lang_pt" aria-pressed="false">PT</button>
   </div>
 </header>
 
@@ -100,10 +107,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     <h1 data-i18n-html="h1">Scan a card.<br><span>See its value.</span></h1>
     <p class="lead" data-i18n="lead">Point your phone at a trading card and PokeScan finds it and shows its market price in seconds. Scan a whole stack and see the total.</p>
     <div class="stores">
-      <a class="store play" id="play" href="https://play.google.com/store/apps/details?id=com.qrreader.hscutari.qrcodereader&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb">
+      <a class="store play" id="play" data-track="play" href="https://play.google.com/store/apps/details?id=com.qrreader.hscutari.qrcodereader&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb">
         <img id="play-badge" data-img="playBadge" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" width="242" height="82">
       </a>
-      <span class="store" id="ios">
+      <span class="store" id="ios" data-track="appstore_soon">
         <span class="soon"><img id="ios-badge" data-img="appStoreBadge" src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="168" height="56"></span>
         <span class="soon-tag" data-i18n="soon">Coming soon</span>
       </span>
@@ -149,9 +156,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 
 <footer>
   <nav>
-    <a href="support/" data-i18n="help">Help and contact</a>
-    <a href="privacy/" data-i18n="privacy">Privacy policy</a>
-    <a href="mailto:pokescan.sprt@gmail.com">pokescan.sprt@gmail.com</a>
+    <a href="support/" data-track="support" data-i18n="help">Help and contact</a>
+    <a href="privacy/" data-track="privacy" data-i18n="privacy">Privacy policy</a>
+    <a href="mailto:pokescan.sprt@gmail.com" data-track="email">pokescan.sprt@gmail.com</a>
+    <a href="#" id="privacy-choices" data-i18n="choices">Privacy choices</a>
   </nav>
   <p data-i18n="legal">PokeScan is an independent fan app by Henrique Scutari. It is not produced, endorsed, supported or affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company. Creatures and cards in the illustrations and animation are made up; screenshots show the app with real card data. Prices come from public market data and are a guide, not an offer.</p>
   <p class="fine" data-i18n="badges">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</p>
@@ -159,6 +167,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 </div>
 
 <script src="images.js"></script>
+<script src="analytics.js"></script>
 <script>
 (function(){
   var PLAY_ID='com.qrreader.hscutari.qrcodereader';
@@ -175,7 +184,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
       f2t:'Preço de mercado',f2:'Veja o preço médio, mínimo e máximo de cada carta e descubra quanto vale o seu fichário.',
       f3t:'Escaneie a pilha',f3:'Adicione carta após carta em um lote e veja o valor total da pilha toda.',
       qrt:'Está no computador?',qr:'Escaneie este código com a câmera do celular para abrir esta página e baixar o app.',
-      help:'Ajuda e contato',privacy:'Política de privacidade',
+      help:'Ajuda e contato',choices:'Escolhas de privacidade',privacy:'Política de privacidade',
       legal:'O PokeScan é um app independente de fã, feito por Henrique Scutari. Não é produzido, endossado, apoiado nem afiliado à Nintendo, Creatures, GAME FREAK ou The Pokémon Company. As criaturas e cartas das ilustrações e da animação são fictícias; as capturas de tela mostram o app com dados reais de cartas. Os preços vêm de dados públicos de mercado e são uma referência, não uma oferta.',
       badges:'Google Play e o logotipo do Google Play são marcas da Google LLC. App Store é uma marca de serviço da Apple Inc.',
       st:'Veja no app',sp:'Cada carta com imagem, coleção e preço de mercado.',
@@ -218,11 +227,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
       '&hl='+(lang==='pt'?'pt_BR':'en')+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=web&utm_campaign=landing');
     ['1','2'].forEach(function(n){document.getElementById('shot'+n).alt=d['shot'+n];});
     setImages(lang);
+    if(window.POKESCAN_ANALYTICS)window.POKESCAN_ANALYTICS.relabel();
   }
 
   if(APP_STORE_URL){
     var ios=document.getElementById('ios'),a=document.createElement('a');
-    a.className='store';a.id='ios';a.href=APP_STORE_URL;
+    a.className='store';a.id='ios';a.href=APP_STORE_URL;a.dataset.track='appstore';
     a.appendChild(document.getElementById('ios-badge'));ios.replaceWith(a);
   }
 
@@ -230,6 +240,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
   var lang=q.get('lang')||saved||((navigator.languages&&navigator.languages[0])||navigator.language||'en');
   lang=/^pt/i.test(lang)?'pt':'en';
   apply(lang);
+  document.getElementById('privacy-choices').addEventListener('click',function(e){e.preventDefault();window.POKESCAN_ANALYTICS.ask();});
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
     try{localStorage.setItem('lang',b.dataset.lang)}catch(e){}apply(b.dataset.lang)})});
 })();
