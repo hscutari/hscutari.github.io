@@ -59,6 +59,17 @@ h1 span{color:var(--cyan);text-shadow:0 0 28px rgba(94,246,255,.45)}
 .phone{position:relative;z-index:2;width:100%;aspect-ratio:9/16;border-radius:34px;overflow:hidden;
   box-shadow:0 0 0 3px rgba(94,246,255,.85),0 0 46px rgba(94,246,255,.45),0 40px 70px rgba(4,6,30,.6);background:#1a1030}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
+/* Focus lock: the ring drifts in wide and soft, snaps onto the phone, pulses once, then holds while the segments turn */
+.ring .lock,.ring circle{transform-box:view-box;transform-origin:100px 100px}
+@media (prefers-reduced-motion:no-preference){
+  .ring .lock{animation:lock 4.5s cubic-bezier(.2,.8,.2,1) infinite}
+  .ring .seg{animation:spin 24s linear infinite}
+  .ring .dots{animation:spin 16s linear infinite reverse}
+  .ring .glow{animation:flash 4.5s ease-out infinite}
+}
+@keyframes lock{0%{transform:scale(1.14);opacity:.25}28%{transform:scale(.95);opacity:1}38%{transform:scale(1.02)}46%,88%{transform:scale(1);opacity:1}100%{transform:scale(1.14);opacity:.25}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes flash{0%,26%{opacity:.14;stroke-width:12}32%{opacity:.5;stroke-width:16}52%,100%{opacity:.14;stroke-width:12}}
 /* Card slots: any image (SVG, PNG, JPG, WebP) is shown as a 5:7 trading card with rounded corners.
    object-fit:cover fills the card without stretching; a picture with another shape is trimmed at the edges. */
 .fan{position:absolute;width:60%;height:auto;aspect-ratio:5/7;object-fit:cover;border-radius:6.4%/4.6%;filter:drop-shadow(0 16px 26px rgba(4,6,30,.55));z-index:1}
@@ -146,10 +157,10 @@ footer nav a{padding:6px 0}
     <ul class="perks"><li data-i18n="p1">Free</li><li data-i18n="p2">No scan limits</li><li data-i18n="p3">No account needed</li></ul>
   </div>
   <div class="stage">
-    <svg class="ring" viewBox="-10 -10 220 220" aria-hidden="true"><g fill="none" stroke="#5EF6FF" stroke-linecap="round">
-      <circle cx="100" cy="100" r="92" stroke-width="5" stroke-dasharray="44 14" opacity=".8"/>
-      <circle cx="100" cy="100" r="80" stroke-width="1.5" stroke-dasharray="2 6" opacity=".9"/>
-      <circle cx="100" cy="100" r="98" stroke-width="12" opacity=".14"/></g></svg>
+    <svg class="ring" viewBox="-10 -10 220 220" aria-hidden="true"><g class="lock" fill="none" stroke="#5EF6FF" stroke-linecap="round">
+      <circle class="seg" cx="100" cy="100" r="92" stroke-width="5" stroke-dasharray="44 14" opacity=".8"/>
+      <circle class="dots" cx="100" cy="100" r="80" stroke-width="1.5" stroke-dasharray="2 6" opacity=".9"/>
+      <circle class="glow" cx="100" cy="100" r="98" stroke-width="12" opacity=".14"/></g></svg>
     <img class="fan c1" data-img="cardTopLeft" src="assets/card-tide-pup.svg" alt="" width="250" height="350">
     <img class="fan c2" data-img="cardTopRight" src="assets/card-sprout-hog.svg" alt="" width="250" height="350">
     <img class="fan c3" data-img="cardBottomLeft" src="assets/card-volt-jelly.svg" alt="" width="250" height="350">
