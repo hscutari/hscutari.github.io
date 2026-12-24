@@ -19,59 +19,76 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--pink:#FF2E93;--violet:#5B1EFF;--cyan:#5EF6FF;--navy:#0C1038;--ink:#f4f2ff;--muted:#c9c2e8}
-*{box-sizing:border-box}
-html{background:var(--navy)}
-body{margin:0;overflow-x:hidden;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  background:radial-gradient(1200px 700px at 10% -10%,rgba(255,46,147,.55),transparent 60%),
-             radial-gradient(1000px 700px at 100% 10%,rgba(91,30,255,.6),transparent 60%),var(--navy);min-height:100vh}
+@font-face{font-family:Outfit;font-weight:600;font-display:swap;src:url(assets/fonts/outfit-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:800;font-display:swap;src:url(assets/fonts/outfit-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--pink:#FF2E93;--violet:#5B1EFF;--cyan:#5EF6FF;--navy:#0C1038;--deep:#080B2A;--ink:#f6f4ff;--muted:#c4bde6;
+  --disp:Outfit,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep)}
+body{margin:0;overflow-x:clip;color:var(--ink);background:var(--deep);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img{max-width:100%}
 a{color:var(--cyan)}
-.wrap{max-width:1040px;margin:0 auto;padding:20px 20px 48px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.15rem;color:var(--ink);text-decoration:none}
-.brand img{width:36px;height:36px;border-radius:9px}
-.lang{display:flex;border:1px solid rgba(94,246,255,.4);border-radius:999px;overflow:hidden}
-.lang button{background:none;border:0;color:var(--ink);font:600 .85rem/1 inherit;padding:8px 12px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--cyan);color:var(--navy)}
-.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:36px 0 12px}
-h1{font-size:clamp(2.1rem,5.2vw,3.4rem);line-height:1.08;margin:0 0 14px;letter-spacing:-.02em}
-h1 span{color:var(--cyan)}
-.lead{font-size:1.15rem;color:var(--muted);margin:0 0 26px;max-width:32rem}
+h1,h2,h3,.brand{font-family:var(--disp)}
+.in{max-width:1180px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+/* Hero band: the icon's pink-to-violet tile, deepening into navy */
+.top{position:relative;overflow:hidden;
+  background:radial-gradient(900px 600px at 78% 42%,rgba(94,246,255,.18),transparent 60%),
+             linear-gradient(160deg,#FF2E93 0%,#B21FD8 34%,#5B1EFF 62%,#141A5C 88%,var(--deep) 100%)}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:20px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.3rem;color:#fff;text-decoration:none}
+.brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.lang{display:flex;background:rgba(8,11,42,.35);border:1px solid rgba(255,255,255,.35);border-radius:999px;overflow:hidden}
+.lang button{background:none;border:0;color:#fff;font:600 .9rem/1 inherit;padding:10px 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--violet)}
+.lang button:focus-visible,.store:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center;padding:40px 0 96px}
+h1{font-size:clamp(2.5rem,4.9vw,3.9rem);font-weight:800;line-height:1.02;margin:0 0 18px;letter-spacing:-.02em;color:#fff}
+h1 span{color:var(--cyan);text-shadow:0 0 28px rgba(94,246,255,.45)}
+.lead{font-size:1.2rem;color:#f1ecff;margin:0 0 28px;max-width:31rem}
 .stores{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
 .store{display:inline-block;position:relative;line-height:0;border-radius:10px}
 .store img{height:56px;width:auto}
 .store.play img{height:82px;margin:-13px}
-.soon{opacity:.55;filter:grayscale(1);pointer-events:none}
-.soon-tag{position:absolute;top:-10px;right:-8px;background:var(--pink);color:#fff;font:700 .7rem/1 system-ui,sans-serif;padding:5px 8px;border-radius:999px;letter-spacing:.02em;line-height:1}
-.fine{font-size:.85rem;color:var(--muted);margin:16px 0 0}
-.phone{justify-self:center;width:min(300px,78vw);aspect-ratio:9/16;border-radius:34px;overflow:hidden;
-  box-shadow:0 0 0 2px rgba(94,246,255,.6),0 0 40px rgba(94,246,255,.35),0 30px 60px rgba(0,0,0,.45);background:#1a1030}
+.soon{opacity:.6;filter:grayscale(1);pointer-events:none}
+.soon-tag{position:absolute;top:-11px;right:-8px;background:var(--cyan);color:var(--navy);font:800 .72rem/1 var(--disp);padding:5px 9px;border-radius:999px;line-height:1}
+.perks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:22px 0 0;padding:0;list-style:none;font-weight:600;color:#fff}
+.perks li{display:flex;align-items:center;gap:7px}
+.perks li::before{content:"";width:18px;height:18px;border-radius:50%;background:var(--cyan) center/11px no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2 6.5 5 9l5-6' fill='none' stroke='%230C1038' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.stage{position:relative;justify-self:center;width:min(300px,62vw);margin:20px 0}
+.ring{position:absolute;left:50%;top:50%;width:225%;aspect-ratio:1;transform:translate(-50%,-50%);z-index:0;pointer-events:none;opacity:.9}
+.phone{position:relative;z-index:2;width:100%;aspect-ratio:9/16;border-radius:34px;overflow:hidden;
+  box-shadow:0 0 0 3px rgba(94,246,255,.85),0 0 46px rgba(94,246,255,.45),0 40px 70px rgba(4,6,30,.6);background:#1a1030}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
-.stage{position:relative;justify-self:center;width:min(300px,62vw)}
-.stage .phone{position:relative;z-index:2;width:100%}
 /* Card slots: any image (SVG, PNG, JPG, WebP) is shown as a 5:7 trading card with rounded corners.
    object-fit:cover fills the card without stretching; a picture with another shape is trimmed at the edges. */
-.fan{position:absolute;width:60%;height:auto;aspect-ratio:5/7;object-fit:cover;border-radius:6.4%/4.6%;filter:drop-shadow(0 12px 24px rgba(0,0,0,.45));z-index:1}
+.fan{position:absolute;width:60%;height:auto;aspect-ratio:5/7;object-fit:cover;border-radius:6.4%/4.6%;filter:drop-shadow(0 16px 26px rgba(4,6,30,.55));z-index:1}
 .fan.c1{left:-44%;top:4%;transform:rotate(-14deg)}
 .fan.c2{right:-44%;top:10%;transform:rotate(12deg)}
 .fan.c3{left:-36%;bottom:2%;transform:rotate(-6deg);z-index:3;width:56%}
 .fan.c4{right:-34%;bottom:-4%;transform:rotate(9deg);z-index:3;width:56%}
-.features li img{width:64px;height:64px;display:block;margin-bottom:8px}
-.shots{margin:56px 0 0;text-align:center}
-.shots h2{font-size:1.6rem;margin:0 0 6px}
-.shots p{color:var(--muted);margin:0 0 22px}
-.shots .row{display:flex;gap:20px;justify-content:center}
-.shots img{width:min(260px,44vw);height:auto;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,.4)}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:48px 0 8px;padding:0;list-style:none}
-.features li{background:rgba(12,16,56,.6);border:1px solid rgba(94,246,255,.25);border-radius:18px;padding:20px}
-.features b{display:block;font-size:1.05rem;margin-bottom:4px}
-.features p{margin:0;color:var(--muted);font-size:.95rem}
-.qr{display:flex;gap:24px;align-items:center;margin:40px 0 0;background:rgba(255,255,255,.06);border-radius:18px;padding:20px}
-.qr img{width:132px;height:132px;border-radius:12px;background:#fff}
-.qr h2{margin:0 0 4px;font-size:1.2rem}
-.qr p{margin:0;color:var(--muted)}
-footer{margin-top:48px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:.85rem;color:var(--muted)}
-footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
+/* Features band */
+.feat{background:var(--deep);padding:72px 0 80px}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin:0;padding:0;list-style:none}
+.features img{width:104px;height:104px;display:block;margin:0 0 14px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.4))}
+.features b{display:block;font:800 1.5rem/1.15 var(--disp);margin-bottom:8px;color:#fff}
+.features p{margin:0;color:var(--muted);font-size:1.02rem;max-width:22rem}
+/* Screenshots band */
+.shots{background:linear-gradient(135deg,var(--pink),var(--violet));padding:72px 0 0;overflow:hidden;text-align:center}
+.shots h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:800;line-height:1.05;margin:0 0 10px;color:#fff}
+.shots p{color:#fff;opacity:.92;margin:0 auto 40px;font-size:1.15rem;max-width:34rem}
+.shots .row{display:flex;gap:28px;justify-content:center;align-items:flex-end}
+.shots img{width:min(300px,42vw);height:auto;border-radius:26px 26px 0 0;box-shadow:0 -10px 50px rgba(8,11,42,.45);display:block}
+.shots img+img{transform:translateY(36px)}
+/* QR + footer */
+.end{background:var(--deep);padding:64px 0 40px}
+.qr{display:flex;gap:28px;align-items:center;margin:0 0 56px}
+.qr img{width:148px;height:148px;border-radius:16px;background:#fff;padding:6px;box-shadow:0 0 0 3px var(--cyan),0 0 30px rgba(94,246,255,.35)}
+.qr h2{margin:0 0 6px;font-size:1.7rem;font-weight:800}
+.qr p{margin:0;color:var(--muted);max-width:30rem}
+footer{padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:.88rem;color:var(--muted)}
+footer nav{display:flex;flex-wrap:wrap;gap:10px 22px;margin-bottom:12px}
+footer nav a{padding:6px 0}
+.fine{font-size:.85rem;color:var(--muted);margin:12px 0 0}
 #privacy-choices{display:none}.has-analytics #privacy-choices{display:inline}
 .consent{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:640px;margin:0 auto;background:#fff;color:#1c1b1f;border-radius:16px;padding:16px 18px;box-shadow:0 10px 40px rgba(0,0,0,.45);font-size:.95rem}
 .consent p{margin:0 0 12px}
@@ -80,21 +97,28 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
 .consent button{font:600 .95rem/1 system-ui,sans-serif;border-radius:999px;padding:10px 16px;border:1px solid #c9c2e8;background:#fff;color:#1c1b1f;cursor:pointer}
 .consent button.primary{background:#5B1EFF;border-color:#5B1EFF;color:#fff}
 @media (max-width:760px){
-  .stage{margin:0 auto;width:min(240px,52vw)}
+  .hero{grid-template-columns:1fr;gap:12px;padding:20px 0 64px;text-align:center}
+  .lead{margin-left:auto;margin-right:auto;font-size:1.08rem}
+  .stores,.perks{justify-content:center}
+  .stage{margin:28px auto 8px;width:min(240px,52vw)}
+  .ring{width:175%}
   .fan{width:50%}.fan.c1{left:-34%}.fan.c2{right:-34%}.fan.c3{left:-32%;width:47%}.fan.c4{right:-32%;width:47%}
-  .shots .row{gap:10px}
-  .hero{grid-template-columns:1fr;gap:28px;padding-top:24px;text-align:center}
-  .lead{margin-left:auto;margin-right:auto}
-  .stores{justify-content:center}
-  .features{grid-template-columns:1fr}
-  .qr{flex-direction:column;text-align:center}
+  .feat{padding:52px 0 56px}
+  .features{grid-template-columns:1fr;gap:34px;text-align:center}
+  .features img{margin:0 auto 10px;width:92px;height:92px}
+  .features p{margin:0 auto}
+  .shots{padding-top:52px}
+  .shots .row{gap:12px}
+  .shots img{border-radius:18px 18px 0 0}
+  .shots img+img{transform:translateY(22px)}
+  .end{padding-top:40px}
   .qr.hide-mobile{display:none}
 }
 @media (prefers-reduced-motion:reduce){.phone video{display:none}.phone{background:center/cover no-repeat var(--poster,url(assets/poster-en.jpg))}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<div class="top"><div class="in">
 <header>
   <a class="brand" href="./" data-track="logo"><img data-img="logo" src="assets/icon-192.png" alt="" width="36" height="36">PokeScan</a>
   <div class="lang" role="group" aria-label="Language">
@@ -117,9 +141,13 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
         <span class="soon-tag" data-i18n="soon">Coming soon</span>
       </span>
     </div>
-    <p class="fine" data-i18n="fine">Free. No scan limits. No account needed.</p>
+    <ul class="perks"><li data-i18n="p1">Free</li><li data-i18n="p2">No scan limits</li><li data-i18n="p3">No account needed</li></ul>
   </div>
   <div class="stage">
+    <svg class="ring" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#5EF6FF" stroke-linecap="round">
+      <circle cx="100" cy="100" r="92" stroke-width="5" stroke-dasharray="44 14" opacity=".8"/>
+      <circle cx="100" cy="100" r="80" stroke-width="1.5" stroke-dasharray="2 6" opacity=".9"/>
+      <circle cx="100" cy="100" r="98" stroke-width="12" opacity=".14"/></g></svg>
     <img class="fan c1" data-img="cardTopLeft" src="assets/card-tide-pup.svg" alt="" width="250" height="350">
     <img class="fan c2" data-img="cardTopRight" src="assets/card-sprout-hog.svg" alt="" width="250" height="350">
     <img class="fan c3" data-img="cardBottomLeft" src="assets/card-volt-jelly.svg" alt="" width="250" height="350">
@@ -131,22 +159,26 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
   </div>
   </div>
 </section>
+</main></div></div>
 
+<section class="feat"><div class="in">
 <ul class="features">
   <li><img data-img="feature1" src="assets/creatures/ember-fox.svg" alt="" width="64" height="64"><b data-i18n="f1t">Instant scan</b><p data-i18n="f1">Hold the card in front of the camera. It is detected automatically, no button to press.</p></li>
   <li><img data-img="feature2" src="assets/creatures/tide-pup.svg" alt="" width="64" height="64"><b data-i18n="f2t">Market prices</b><p data-i18n="f2">See the market, low and high price for each card, so you know what your binder is worth.</p></li>
   <li><img data-img="feature3" src="assets/creatures/volt-jelly.svg" alt="" width="64" height="64"><b data-i18n="f3t">Scan a stack</b><p data-i18n="f3">Add card after card to a batch and get the total value of the whole pile.</p></li>
 </ul>
+</div></section>
 
-<section class="shots" aria-labelledby="shots-title">
+<section class="shots" aria-labelledby="shots-title"><div class="in">
   <h2 id="shots-title" data-i18n="st">See it in the app</h2>
   <p data-i18n="sp">Every card with its picture, set and market price.</p>
   <div class="row">
     <img id="shot1" data-img="screenshot1" src="assets/shot-en-US-phone-01.jpg" alt="Card detail screen with the market, low and high price" width="540" height="960" loading="lazy">
     <img id="shot2" data-img="screenshot2" src="assets/shot-en-US-phone-02.jpg" alt="Search results with a price under each card" width="540" height="960" loading="lazy">
   </div>
-</section>
+</div></section>
 
+<div class="end"><div class="in">
 <section class="qr hide-mobile" aria-labelledby="qr-title">
   <img data-img="qr" src="assets/qr.png" alt="QR code for this page" width="132" height="132">
   <div>
@@ -154,7 +186,6 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
     <p data-i18n="qr">Scan this code with your phone camera to open this page and get the app.</p>
   </div>
 </section>
-</main>
 
 <footer>
   <nav>
@@ -166,7 +197,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
   <p data-i18n="legal">PokeScan is an independent fan app by Henrique Scutari. It is not produced, endorsed, supported or affiliated with Nintendo, Creatures, GAME FREAK or The Pokémon Company. Creatures and cards in the illustrations and animation are made up; screenshots show the app with real card data. Prices come from public market data and are a guide, not an offer.</p>
   <p class="fine" data-i18n="badges">Google Play and the Google Play logo are trademarks of Google LLC. App Store is a service mark of Apple Inc.</p>
 </footer>
-</div>
+</div></div>
 
 <script src="images.js"></script>
 <script src="analytics.js"></script>
@@ -181,7 +212,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:18px;margin-bottom:12px}
       h1:'Escaneie a carta.<br><span>Veja o valor.</span>',
       lead:'Aponte o celular para uma carta colecionável e o PokeScan encontra a carta e mostra o preço de mercado em segundos. Escaneie a pilha inteira e veja o total.',
       soon:'Em breve',
-      fine:'Grátis. Sem limite de scans. Sem cadastro.',
+      p1:'Grátis',p2:'Sem limite de scans',p3:'Sem cadastro',
       f1t:'Scan na hora',f1:'Segure a carta na frente da câmera. Ela é reconhecida sozinha, sem apertar botão.',
       f2t:'Preço de mercado',f2:'Veja o preço médio, mínimo e máximo de cada carta e descubra quanto vale o seu fichário.',
       f3t:'Escaneie a pilha',f3:'Adicione carta após carta em um lote e veja o valor total da pilha toda.',
