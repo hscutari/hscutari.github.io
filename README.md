@@ -10,5 +10,6 @@ Public developer website for Henrique Scutari's Android and iOS apps, served by 
 - `pokescan/analytics.js` – visit and button counting with Google Analytics for Firebase, behind a consent question. Put the web app Measurement ID in `POKESCAN_FIREBASE_MEASUREMENT_ID`; while it is empty nothing is loaded or sent. Add `data-track="name"` to any new button to count it.
 - `pokescan/privacy/` – PokeScan privacy policy (Android and iOS).
 - `mtg-card-scanner/` – MTG Card Scanner landing page. Pictures and screenshots are listed in its `images.js`. Visit counting (`analytics.js`) shares the PokeScan page's Measurement ID and asks for consent; reports tell the pages apart by page path.
+- `mtg-card-scanner/app-privacy/` – MTG Card Scanner app privacy policy (Android and iOS). The app and its store pages link here, so keep the address. `mtg-card-scanner/privacy/` covers the web page only.
 
 Everything here is public. Never commit keys, keystores, google-services.json or passwords.
