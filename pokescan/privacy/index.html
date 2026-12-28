@@ -43,7 +43,7 @@ ul{padding-left:1.3em}
 <tr><td>Approximate location (from IP address)</td><td>Yes, only after you agree</td><td>Show ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Ad interactions and diagnostics</td><td>Yes, only after you agree</td><td>Show and measure ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Crash reports (error details, device model, Android version, random install ID)</td><td>Only the reports you choose to send</td><td>Find and fix crashes</td><td>Google Firebase Crashlytics (as our service provider)</td></tr>
-<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>Depends on the country: only if you agree, after a notice, or from the start. You can always turn it off</td><td>See what works and what to fix. Google also uses it to improve its own products</td><td>Google (Google Analytics for Firebase)</td></tr>
+<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>Depends on the country: only if you agree, after a notice, from the start, or not at all (South Korea). You can always turn it off</td><td>See what works and what to fix. Google also uses it to improve its own products</td><td>Google (Google Analytics for Firebase)</td></tr>
 </tbody>
 </table></div>
 
@@ -92,12 +92,13 @@ ul{padding-left:1.3em}
 <h2 id="usage">Usage data</h2>
 <p><strong>Android, version 5.5.0 and later.</strong> The app collects how it is used, to see what works and what to fix. Whether it asks you first depends on where you are:</p>
 <ul>
-<li><strong>In the EU/EEA, the UK, Switzerland, Canada and South Korea:</strong> at an app start after your first one, the app asks. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</li>
+<li><strong>In the EU/EEA, the UK, Switzerland and Canada:</strong> at an app start after your first one, the app asks. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</li>
 <li><strong>In Brazil:</strong> at an app start after your first one, the app shows a notice. Nothing is sent before you close it with <strong>OK</strong>. <strong>Turn off</strong> in the notice keeps collection off.</li>
+<li><strong>In South Korea:</strong> the app collects no usage data. It shows no question and no switch, even if you agreed in another country.</li>
 <li><strong>In other countries:</strong> collection is <strong>on from the first time you open the app, without a question</strong>.</li>
 </ul>
-<p>You can turn it off any time, in every country. Where we don't ask for your agreement and the law requires a legal basis (such as Brazil's LGPD), it is our legitimate interest in improving the app, and turning it off is how you object.</p>
-<p>The app decides this from your SIM card, mobile network, region setting and time zone, on your device. If they point to different countries, the stricter rule applies. An answer you gave before is kept wherever you are.</p>
+<p>You can turn it off any time, wherever it is collected. Where we don't ask for your agreement and the law requires a legal basis (such as Brazil's LGPD), it is our legitimate interest in improving the app, and turning it off is how you object.</p>
+<p>The app decides this from your SIM card, mobile network, region setting and time zone, on your device. If they point to different countries, the stricter rule applies. It checks this each time it starts. An answer you gave before is kept wherever you are, but in South Korea nothing is collected.</p>
 <p><strong>Google Analytics for Firebase</strong> collects on our behalf:</p>
 <ul>
 <li>when you open the app and for how long. The first data sent also includes when you first opened the app and, if you saw the question or the notice, how long it had been open when you closed it,</li>

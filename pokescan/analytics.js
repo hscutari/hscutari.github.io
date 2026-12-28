@@ -26,20 +26,23 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
  */
 (function () {
   var ID = (window.POKESCAN_FIREBASE_MEASUREMENT_ID || "").trim();
-  var KEY = "pokescan_analytics_consent"; // "granted" | "denied"
+  var KEY = "pokescan_analytics_consent_2"; // "granted" | "denied"
+  // The first question did not say that Google uses the data too: its "No thanks" still counts,
+  // its "Allow" is asked again.
+  var OLD_KEY = "pokescan_analytics_consent";
   if (!/^G-[A-Z0-9]+$/.test(ID)) {         // empty or not a valid ID: do nothing
     window.POKESCAN_ANALYTICS = { ask: function () {} };
     return;
   }
 
   var TXT = {
-    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. It is never used for ads.",
+    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. Google also uses this data to improve its own products and services, but not to personalise ads.",
           yes: "Allow", no: "No thanks", more: "Privacy policy" },
-    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. Nunca é usado para anúncios.",
+    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. O Google também usa esses dados para melhorar os próprios produtos e serviços, mas não para personalizar anúncios.",
           yes: "Permitir", no: "Não, obrigado", more: "Política de privacidade" }
   };
   function lang() { return /^pt/i.test(document.documentElement.lang) ? "pt" : "en"; }
-  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function get() { try { return localStorage.getItem(KEY) || (localStorage.getItem(OLD_KEY) === "denied" ? "denied" : null); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
   function src() {
