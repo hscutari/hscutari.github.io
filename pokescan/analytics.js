@@ -22,24 +22,47 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
  *  - Each tap on an element with data-track="name" in index.html is sent as the
  *    event "landing_click" with button=<name> (play, appstore, appstore_soon,
  *    lang_en, lang_pt, logo, support, privacy, email), page_lang and src.
+ *  - Visitors in the EU/EEA, the UK, Switzerland and South Korea are asked nothing and nothing is
+ *    loaded, even after an earlier "Allow", as in the app. The page never looks the country up:
+ *    the browser's time zone and languages decide, one sign is enough, and a browser that hides
+ *    its time zone (UTC) counts as one of them. Europe is a PROVISIONAL choice (28 Dec 2026)
+ *    while Google's data sharing is on: Henrique can still change it.
  *  - Ads features are off: no Google signals, no ad personalisation.
  */
 (function () {
   var ID = (window.POKESCAN_FIREBASE_MEASUREMENT_ID || "").trim();
-  var KEY = "pokescan_analytics_consent"; // "granted" | "denied"
-  if (!/^G-[A-Z0-9]+$/.test(ID)) {         // empty or not a valid ID: do nothing
-    window.POKESCAN_ANALYTICS = { ask: function () {} };
+  var KEY = "pokescan_analytics_consent_2"; // "granted" | "denied"
+  // The first question did not say that Google uses the data too: its "No thanks" still counts,
+  // its "Allow" is asked again.
+  var OLD_KEY = "pokescan_analytics_consent";
+  // Same places as UsageRegion.kt in the Android app.
+  var OFF_COUNTRIES = ("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO " +
+    "GB CH AX GF GP MQ MF RE YT SJ GG JE IM GI KR").split(" ");
+  var OFF_ZONES = new RegExp("^(Europe/.*|Asia/(Nicosia|Famagusta|Seoul)|Atlantic/(Azores|Canary|Fa(e)?roe|Madeira|Reykjavik)|" +
+    "Arctic/Longyearbyen|Africa/Ceuta|America/(Cayenne|Guadeloupe|Martinique|Marigot)|Indian/(Mayotte|Reunion)|" +
+    "GB|GB-Eire|Eire|Iceland|Poland|Portugal|CET|EET|MET|WET|ROK|UTC|GMT|Etc/.*)?$");
+  function notCountedHere() {
+    var zone = "";
+    try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone || ""; } catch (e) {}
+    var langs = [].concat(navigator.languages || navigator.language || []);
+    return OFF_ZONES.test(zone) || langs.some(function (l) {
+      var parts = l.toUpperCase().split("-");
+      return parts[0] === "KO" || parts.slice(1).some(function (x) { return OFF_COUNTRIES.indexOf(x) >= 0; });
+    });
+  }
+  if (!/^G-[A-Z0-9]+$/.test(ID) || notCountedHere()) { // do nothing
+    window.POKESCAN_ANALYTICS = { ask: function () {}, relabel: function () {} };
     return;
   }
 
   var TXT = {
-    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. It is never used for ads.",
+    en: { q: "Can we count your visit and button taps with Google Analytics? Google also uses this data to improve its products, including its advertising services. Your internet address may also reach our Google Ads account.",
           yes: "Allow", no: "No thanks", more: "Privacy policy" },
-    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. Nunca é usado para anúncios.",
+    pt: { q: "Podemos contar sua visita e seus toques nos botões com o Google Analytics? O Google também usa esses dados para melhorar os próprios produtos, incluindo os de publicidade. Seu endereço de internet também pode chegar à nossa conta do Google Ads.",
           yes: "Permitir", no: "Não, obrigado", more: "Política de privacidade" }
   };
   function lang() { return /^pt/i.test(document.documentElement.lang) ? "pt" : "en"; }
-  function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
+  function get() { try { return localStorage.getItem(KEY) || (localStorage.getItem(OLD_KEY) === "denied" ? "denied" : null); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
   function src() {
