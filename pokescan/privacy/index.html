@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Poke Scan Privacy Policy</title>
-<meta name="claude:search" content="Privacy policy for the app Poke Scan (Android, iPhone and iPad): camera, on-device data, card price lookups, Google AdMob ads, consent and user rights.">
+<meta name="claude:search" content="Privacy policy for the app Poke Scan (Android, iPhone and iPad): camera, on-device data, card price lookups, Google AdMob ads, optional usage data, consent and user rights.">
 <style>
 :root{--bg:#ffffff;--fg:#1c1b1f;--muted:#5f5c66;--line:#e2dfe8;--accent:#3a5bc7;--card:#f6f5f9}
 @media (prefers-color-scheme:dark){:root{--bg:#141318;--fg:#e8e6ee;--muted:#a9a5b3;--line:#34323b;--accent:#9db3ff;--card:#1e1d23}}
@@ -26,7 +26,7 @@ ul{padding-left:1.3em}
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Poke Scan for Android, iPhone and iPad · Last updated: December 24, 2026</p>
+<p class="meta">Poke Scan for Android, iPhone and iPad · Last updated: December 28, 2026</p>
 
 <p>This policy explains what data <strong>Poke Scan</strong> ("the app", also listed as PokeScan) collects, why, and who it is shared with. It covers the Android app and the iPhone and iPad app. Where they differ, see <a href="#ios">On iPhone and iPad</a>.</p>
 
@@ -38,11 +38,12 @@ ul{padding-left:1.3em}
 <tbody>
 <tr><td>Camera images</td><td><strong>No.</strong> Processed on your device only</td><td>Recognise the card or QR code you scan</td><td>Nobody</td></tr>
 <tr><td>Your collection, decks, favourites, QR codes</td><td>Stored on your device only</td><td>Core app features</td><td>Nobody</td></tr>
-<tr><td>Card names and set codes you look up</td><td>Sent without any identifier to card data and price services</td><td>Show card details and prices</td><td>pokemontcg.io, TCGplayer and the card stores listed below</td></tr>
+<tr><td>Card names and set codes you look up</td><td>Sent without any identifier to card data and price services</td><td>Show card details and prices</td><td>The card data services listed under <a href="#cards">Card data and prices</a></td></tr>
 <tr><td>Advertising ID and other device identifiers</td><td>Yes, only after you agree</td><td>Show ads</td><td>Google AdMob</td></tr>
 <tr><td>Approximate location (from IP address)</td><td>Yes, only after you agree</td><td>Show ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Ad interactions and diagnostics</td><td>Yes, only after you agree</td><td>Show and measure ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Crash reports (error details, device model, Android version, random install ID)</td><td>Only the reports you choose to send</td><td>Find and fix crashes</td><td>Google Firebase Crashlytics (as our service provider)</td></tr>
+<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>Only if you agree</td><td>See what works and what to fix</td><td>Google Analytics for Firebase (as our service provider)</td></tr>
 </tbody>
 </table></div>
 
@@ -53,8 +54,14 @@ ul{padding-left:1.3em}
 <h2>Data stored on your device</h2>
 <p>Your card collection, decks, favourites, scan history and saved codes stay on your device. They are removed when you uninstall the app or clear its data. The app does not upload them.</p>
 
-<h2>Card data and prices</h2>
-<p>To show card details, images and prices, the app downloads public data from <a href="https://pokemontcg.io">pokemontcg.io</a>, <a href="https://www.tcgplayer.com">TCGplayer</a> and, for Brazilian prices, Liga Pokémon and some Brazilian card stores. These requests contain only the card or set you are looking at. They contain no account, advertising ID or other identifier, but like any internet request they reveal your IP address to that service.</p>
+<h2 id="cards">Card data and prices</h2>
+<p>To show card details, pictures and prices, the app downloads public data. The requests contain only what is needed to find the card, such as its name, number or set and the card language. They contain no account, advertising ID or other identifier of yours, but like any internet request they reveal your IP address to that service. On Android it depends on the app version:</p>
+<ul>
+<li><strong>Version 5.5.0 and later:</strong> card details, pictures and prices come from <a href="https://tcgdex.dev">TCGdex</a>. The prices are TCGplayer's market prices, as published by TCGdex. For some cards that TCGdex has no picture of, the app loads the picture from pokemontcg.io or from our own storage at Google (Cloud Storage for Firebase).</li>
+<li><strong>Earlier versions:</strong> card details, pictures and prices come from <a href="https://pokemontcg.io">pokemontcg.io</a>, <a href="https://www.tcgplayer.com">TCGplayer</a> and, for Brazilian prices, Liga Pokémon and some Brazilian card stores.</li>
+</ul>
+<p>Our own picture storage answers only the genuine app. Before the first picture from it, Google Play checks the app and the device (Firebase App Check with the Play Integrity API). For that check, Google processes information about the app, whether it was installed from Google Play by a Google account on the device, and a security certificate of the device. We use it only to protect the storage from misuse, not to identify you.</p>
+<p>If you tap a link to another site, such as TCGplayer, it opens in your browser and that site's own privacy policy applies.</p>
 
 <h2>Ads</h2>
 <p>The app is free and shows ads through <strong>Google AdMob</strong>. Before the first ad (after your first scan, or the next time you open the app), the app tells you what ad data is collected and asks you to tap <strong>Agree</strong>. The ads service is not started, and none of the data below is collected, until you agree.</p>
@@ -65,11 +72,11 @@ ul{padding-left:1.3em}
 <li><strong>ad interaction</strong> data (for example ads viewed and tapped) and <strong>diagnostics</strong> (for example performance and crash data from the ads SDK).</li>
 </ul>
 <p>Google uses this data to show and measure ads, and to prevent fraud and abuse. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-<p><strong>Users in the EU/EEA, UK and Switzerland:</strong> after you agree, Google's consent form (a Google-certified consent management platform) asks whether ads may be personalised. You can change this any time in <strong>Info screen → Privacy settings</strong>.</p>
+<p><strong>Users in the EU/EEA, UK and Switzerland:</strong> after you agree, Google's consent form (a Google-certified consent management platform) asks whether ads may be personalised. You can change this any time in <strong>Settings → Privacy choices</strong>.</p>
 <p><strong>Your choices:</strong></p>
 <ul>
 <li>Tap <strong>Not now</strong> on the ads notice: the ads service is never started.</li>
-<li>Change your choice later in <strong>Info screen → Privacy settings</strong>.</li>
+<li>Change your choice later in <strong>Settings → Privacy choices</strong>.</li>
 <li>Reset or delete your advertising ID in Android Settings → Privacy → Ads.</li>
 </ul>
 
@@ -82,8 +89,25 @@ ul{padding-left:1.3em}
 <p>A crash report contains the error details (stack trace and app state at the time of the crash), your device model, Android version and free storage/memory at that moment, the app version, and a random identifier for this installation of the app (used to count how many installs a crash affects). It does not contain your cards, collection, photos, advertising ID, name or contact details.</p>
 <p>Reports are processed by <strong>Google Firebase Crashlytics</strong> on our behalf and kept for 90 days. Google does not use them for advertising. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>. To delete crash reports you sent, contact us at the address above.</p>
 
+<h2 id="usage">Usage data</h2>
+<p><strong>Android, version 5.5.0 and later.</strong> At an app start after your first one, the app asks whether it may collect how you use it. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</p>
+<p>If you agree, <strong>Google Analytics for Firebase</strong> collects on our behalf:</p>
+<ul>
+<li>when you open the app and for how long. The first data sent also includes when you first opened the app and how long it had been open when you tapped Agree,</li>
+<li>how you installed the app (the install source Google Play reports, such as a link or a search),</li>
+<li>that the card scanner was opened, and how a scan ended: sure match, you had to choose, or not found,</li>
+<li>that a card was opened and from which screen, or added to a deck or the collection,</li>
+<li>that the app asked Google Play for its rating card,</li>
+<li>if you also agreed to ads: that an ad was requested, shown or tapped,</li>
+<li>if you send a crash report, or turned on <strong>Send crash reports</strong>: that the app crashed, and when,</li>
+<li>your app and Android version, language and device model, your approximate location derived from your IP address, and a random identifier for this installation of the app.</li>
+</ul>
+<p>It does <strong>not</strong> include card names, searches, photos, your collection, your name, your contact details or your advertising ID, and it is not used to personalise ads. While usage data is on, a crash report you send can also list the events that came just before the crash.</p>
+<p>You can turn it off any time in <strong>Settings → Share usage data</strong>. That stops collection and resets the random identifier. @@RETENTION@@ See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>.</p>
+<p><strong>Earlier Android versions, and the iPhone and iPad app,</strong> do not use Google Analytics for Firebase or any other analytics service.</p>
+
 <h2 id="ios">On iPhone and iPad</h2>
-<p>The iPhone and iPad app collects the same kinds of data as described above, with these differences:</p>
+<p>The iPhone and iPad app collects the same kinds of data as described above, except usage data, with these differences:</p>
 <ul>
 <li><strong>Camera:</strong> images are processed on your device with Apple's Vision framework. They are not uploaded, stored or shared. The app explains camera use first, then iOS asks for camera permission.</li>
 <li><strong>Card data and prices:</strong> come from <a href="https://pokemontcg.io">pokemontcg.io</a> and TCGplayer only.</li>
@@ -91,9 +115,6 @@ ul{padding-left:1.3em}
 <li><strong>Age range:</strong> on iOS 26 and later the app may ask iOS for your age range (using Apple's Declared Age Range). Only the range is kept, on your device, and it is never sent anywhere. If you are under 18 the app never asks for tracking.</li>
 <li><strong>Crash reports:</strong> work as described above (nothing is sent until you choose <strong>Send</strong> or <strong>Always send</strong>). A report contains the error details, device model, iOS version, app version and a random install identifier.</li>
 </ul>
-
-<h2>Analytics</h2>
-<p>The app does not use Google Analytics for Firebase or any other analytics service. Firebase is used only for the crash reports described above.</p>
 
 <h2 id="website">This website</h2>
 <p>The PokeScan web page at hscutari.github.io/pokescan/ asks before counting anything. Only if you tap <strong>Allow</strong> does it load <strong>Google Analytics for Firebase</strong>, which then records your visit and which buttons you tap on the page (for example the Google Play button), the link or campaign that brought you there, and general device information such as browser, operating system, screen size, language and approximate location (city or country, derived from your IP address). Google Analytics stores a random identifier in a cookie in your browser so that repeat visits are counted once. We use these numbers only to see how many people visit and which links work. Google signals and ad personalisation are turned off, and we don't use the data for advertising. If you tap <strong>No thanks</strong>, nothing is sent. You can change your choice any time with <strong>Privacy choices</strong> at the bottom of the page. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites that use its services</a>.</p>
