@@ -45,9 +45,9 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
   }
 
   var TXT = {
-    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. Google also uses this data to improve its own products and services, including its advertising services.",
+    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. Google also uses this data to improve its own products and services, including its advertising services. Your internet address may also reach the Google Ads account linked to our statistics.",
           yes: "Allow", no: "No thanks", more: "Privacy policy" },
-    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. O Google também usa esses dados para melhorar os próprios produtos e serviços, incluindo os de publicidade.",
+    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. O Google também usa esses dados para melhorar os próprios produtos e serviços, incluindo os de publicidade. Seu endereço de internet também pode chegar à conta do Google Ads vinculada às nossas estatísticas.",
           yes: "Permitir", no: "Não, obrigado", more: "Política de privacidade" }
   };
   function lang() { return /^pt/i.test(document.documentElement.lang) ? "pt" : "en"; }
