@@ -22,6 +22,8 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
  *  - Each tap on an element with data-track="name" in index.html is sent as the
  *    event "landing_click" with button=<name> (play, appstore, appstore_soon,
  *    lang_en, lang_pt, logo, support, privacy, email), page_lang and src.
+ *  - Visitors in South Korea are asked nothing and nothing is loaded, as in the app. The page
+ *    can't know the country, so the browser's time zone and languages decide: one sign is enough.
  *  - Ads features are off: no Google signals, no ad personalisation.
  */
 (function () {
@@ -30,15 +32,22 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
   // The first question did not say that Google uses the data too: its "No thanks" still counts,
   // its "Allow" is asked again.
   var OLD_KEY = "pokescan_analytics_consent";
-  if (!/^G-[A-Z0-9]+$/.test(ID)) {         // empty or not a valid ID: do nothing
-    window.POKESCAN_ANALYTICS = { ask: function () {} };
+  function inSouthKorea() {
+    var zone = "";
+    try { zone = Intl.DateTimeFormat().resolvedOptions().timeZone; } catch (e) {}
+    var langs = [].concat(navigator.languages || navigator.language || []);
+    return /^(Asia\/Seoul|ROK)$/.test(zone) ||
+      langs.some(function (l) { return /^ko\b|-KR\b/i.test(l); });
+  }
+  if (!/^G-[A-Z0-9]+$/.test(ID) || inSouthKorea()) { // no valid ID, or South Korea: do nothing
+    window.POKESCAN_ANALYTICS = { ask: function () {}, relabel: function () {} };
     return;
   }
 
   var TXT = {
-    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. Google also uses this data to improve its own products and services, but not to personalise ads.",
+    en: { q: "Can we count your visit? We use Google Analytics for Firebase to see how many people open this page and which buttons they tap. Google also uses this data to improve its own products and services, including its advertising services.",
           yes: "Allow", no: "No thanks", more: "Privacy policy" },
-    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. O Google também usa esses dados para melhorar os próprios produtos e serviços, mas não para personalizar anúncios.",
+    pt: { q: "Podemos contar sua visita? Usamos o Google Analytics para Firebase para saber quantas pessoas abrem esta página e quais botões tocam. O Google também usa esses dados para melhorar os próprios produtos e serviços, incluindo os de publicidade.",
           yes: "Permitir", no: "Não, obrigado", more: "Política de privacidade" }
   };
   function lang() { return /^pt/i.test(document.documentElement.lang) ? "pt" : "en"; }
