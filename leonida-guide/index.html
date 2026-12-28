@@ -19,6 +19,60 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<!-- App facts for search engines and AI tools. Keep them the same as the "App details" section below and the Google Play listing.
+     Add ratings only if real ones are also shown on this page. When the iPhone app is live, add iOS to operatingSystem and its link to sameAs. -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MobileApplication",
+ "@id": "https://hscutari.github.io/leonida-guide/#app",
+ "name": "Leonida Guide",
+ "alternateName": [
+  "GTA 6 Map & Cheats: Leonida",
+  "GTA 6 Mapa e Códigos: Leonida"
+ ],
+ "description": "An unofficial GTA 6 guide for your phone: an offline map of Leonida, cheats with the buttons drawn out, cars, weapons and missions.",
+ "disambiguatingDescription": "Unofficial fan app. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive.",
+ "url": "https://hscutari.github.io/leonida-guide/",
+ "mainEntityOfPage": "https://hscutari.github.io/leonida-guide/",
+ "installUrl": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide",
+ "sameAs": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide",
+ "image": "https://hscutari.github.io/leonida-guide/assets/icon-512.png",
+ "screenshot": [
+  "https://hscutari.github.io/leonida-guide/assets/shot-map-en.webp",
+  "https://hscutari.github.io/leonida-guide/assets/shot-home-en.webp",
+  "https://hscutari.github.io/leonida-guide/assets/shot-weapon-en.webp"
+ ],
+ "applicationCategory": "ReferenceApplication",
+ "operatingSystem": "Android 8.0 or later",
+ "contentRating": "ESRB Teen",
+ "inLanguage": [
+  "en",
+  "fr",
+  "pt-BR"
+ ],
+ "isAccessibleForFree": true,
+ "featureList": [
+  "Street map of Leonida that works offline",
+  "Map layer with hidden collectibles and Easter eggs",
+  "Cheats with the buttons in order, for PlayStation or Xbox",
+  "Compare up to four cars or weapons side by side",
+  "Missions in order, with spoilers hidden until you ask",
+  "Weapon damage, accuracy, handling and range as gauges"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD",
+  "availability": "https://schema.org/InStock",
+  "url": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide"
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Henrique Scutari"
+ }
+}
+</script>
 <style>
 @font-face{font-family:Unbounded;font-weight:200 900;font-display:swap;src:url(assets/fonts/unbounded.woff2) format("woff2")}
 @font-face{font-family:Inter;font-weight:100 900;font-display:swap;src:url(assets/fonts/inter.woff2) format("woff2")}
@@ -159,6 +213,11 @@ h1{font-size:clamp(2.2rem,3.9vw,3.2rem);font-weight:900}
 .dial{display:grid;place-items:center;width:min(84px,82%);aspect-ratio:1;margin:0 auto 8px;border-radius:50%;font:700 1.25rem/1 var(--mono);
   background:radial-gradient(circle closest-side,var(--ink2) 80%,transparent 82%),conic-gradient(var(--c) var(--v),#2B1840 0)}
 
+/* App details */
+.facts dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,5vw,72px);margin:28px 0 0}
+.facts dl div{display:grid;grid-template-columns:minmax(0,10rem) minmax(0,1fr);gap:4px 20px;padding:16px 0;border-top:1px solid #2B3157}
+.facts dt{color:var(--mute)}.facts dd{margin:0;font-weight:600}
+
 /* Get it */
 .get{background:var(--sunset);color:var(--ink);padding:clamp(48px,6vw,80px) 0}
 .get .in{display:flex;gap:clamp(24px,4vw,56px);align-items:center}
@@ -191,8 +250,9 @@ footer p{max-width:62rem;margin-top:10px}
   .map .in,.cards,.pair>.in{grid-template-columns:minmax(0,1fr)}
   .get .qr,.onweb{display:none}.onphone{display:block}
   .gun{height:150px}
+  .facts dl{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:480px){.keys{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:290px}.store img{height:44px}.dial{font-size:1.05rem}.dials{grid-template-columns:repeat(2,minmax(0,1fr))}.dials li{font-size:.95rem}.big .keys{padding-top:22px}}
+@media (max-width:480px){.facts dl div{grid-template-columns:minmax(0,1fr)}.keys{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:290px}.store img{height:44px}.dial{font-size:1.05rem}.dials{grid-template-columns:repeat(2,minmax(0,1fr))}.dials li{font-size:.95rem}.big .keys{padding-top:22px}}
 @media (prefers-reduced-motion:no-preference){
   .palm{animation:sway 9s ease-in-out infinite alternate}.palm.b{animation-duration:7s}
   .big .keys li{animation:press 6s calc(var(--i)*.38s) infinite}
@@ -313,6 +373,20 @@ footer p{max-width:62rem;margin-top:10px}
   </section>
 </div></div>
 
+<section class="band facts" id="details"><div class="in">
+  <h2 data-i18n="f">App details</h2>
+  <dl>
+    <div><dt data-i18n="f_name">Name on Google Play</dt><dd data-i18n="f_name_v">GTA 6 Map &amp; Cheats: Leonida</dd></div>
+    <div><dt data-i18n="f_price">Price</dt><dd data-i18n="f_price_v">Free</dd></div>
+    <div><dt data-i18n="f_os">Works on</dt><dd data-i18n="f_os_v">Android 8.0 or later. The iPhone app is not out yet.</dd></div>
+    <div><dt data-i18n="f_langs">Languages</dt><dd data-i18n="f_langs_v">Menus in English, French and Brazilian Portuguese. Guide text in English for now.</dd></div>
+    <div><dt data-i18n="f_offline">Offline</dt><dd data-i18n="f_offline_v">The guide works offline. Vehicle and weapon pictures need internet the first time.</dd></div>
+    <div><dt data-i18n="f_age">Age rating</dt><dd data-i18n="f_age_v">Teen (ESRB)</dd></div>
+    <div><dt data-i18n="f_cat">Category</dt><dd data-i18n="f_cat_v">Books &amp; Reference</dd></div>
+    <div><dt data-i18n="f_by">Made by</dt><dd data-i18n="f_by_v">Henrique Scutari, independent developer. Unofficial fan app.</dd></div>
+  </dl>
+</div></section>
+
 <section class="get"><div class="in">
   <img class="qr" src="assets/qr.png" alt="QR code for this page" data-pt-alt="Código QR desta página" width="190" height="190">
   <div>
@@ -369,8 +443,17 @@ footer p{max-width:62rem;margin-top:10px}
     m1:'Missões em ordem',m1d:'Marque conforme avança. Os detonados com spoiler ficam escondidos até você pedir.',
     m2:'Atributos das armas',m2d:'Dano, precisão, manuseio e alcance em medidores simples, com o preço.',
     w1:'Dano',w2:'Precisão',w3:'Manuseio',w4:'Alcance',
-    qrt:'Baixe no seu celular',qr:'Escaneie o código com a câmera do celular. No Google Play, o app aparece como “GTA 6 Map & Cheats: Leonida”.',
-    qrm:'No Google Play, o app aparece como “GTA 6 Map & Cheats: Leonida”.',
+    qrt:'Baixe no seu celular',qr:'Escaneie o código com a câmera do celular. No Google Play, o app aparece como “GTA 6 Mapa e Códigos: Leonida”.',
+    qrm:'No Google Play, o app aparece como “GTA 6 Mapa e Códigos: Leonida”.',
+    f:'Detalhes do app',
+    f_name:'Nome no Google Play',f_name_v:'GTA 6 Mapa e Códigos: Leonida',
+    f_price:'Preço',f_price_v:'Grátis',
+    f_os:'Funciona em',f_os_v:'Android 8.0 ou mais recente. O app para iPhone ainda não saiu.',
+    f_langs:'Idiomas',f_langs_v:'Menus em português do Brasil, inglês e francês. Textos do guia em inglês, por enquanto.',
+    f_offline:'Sem internet',f_offline_v:'O guia funciona offline. As fotos de veículos e armas precisam de internet na primeira vez.',
+    f_age:'Classificação',f_age_v:'14 anos',
+    f_cat:'Categoria',f_cat_v:'Livros e referências',
+    f_by:'Feito por',f_by_v:'Henrique Scutari, desenvolvedor independente. App de fã, não oficial.',
     privacy:'Política de privacidade do app',privacyPage:'Privacidade desta página',choices:'Escolhas de privacidade',
     legal:'O Leonida Guide é um app de fã, não oficial, feito por Henrique Scutari. Não é afiliado, endossado nem patrocinado pela Rockstar Games ou pela Take-Two Interactive. Grand Theft Auto e GTA são marcas da Take-Two Interactive Software, Inc.',
     shots:'A arte é nossa. Os painéis desta página foram redesenhados a partir do app, e formas simples ficam no lugar das fotos de veículos e armas, que o app carrega pela internet. Os menus do app estão em português; os textos do guia, por enquanto, em inglês.',
