@@ -43,7 +43,7 @@ ul{padding-left:1.3em}
 <tr><td>Approximate location (from IP address)</td><td>Yes, only after you agree</td><td>Show ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Ad interactions and diagnostics</td><td>Yes, only after you agree</td><td>Show and measure ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Crash reports (error details, device model, Android version, random install ID)</td><td>Only the reports you choose to send</td><td>Find and fix crashes</td><td>Google Firebase Crashlytics (as our service provider)</td></tr>
-<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>In the EU/EEA, the UK and Switzerland only if you agree. Elsewhere yes, until you turn it off</td><td>See what works and what to fix</td><td>Google Analytics for Firebase (as our service provider)</td></tr>
+<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>Depends on the country: only if you agree, after a notice, or from the start. You can always turn it off</td><td>See what works and what to fix</td><td>Google Analytics for Firebase (as our service provider)</td></tr>
 </tbody>
 </table></div>
 
@@ -57,7 +57,7 @@ ul{padding-left:1.3em}
 <h2 id="cards">Card data and prices</h2>
 <p>To show card details, pictures and prices, the app downloads public data. The requests contain only what is needed to find the card, such as its name, number or set and the card language. They contain no account, advertising ID or other identifier of yours, but like any internet request they reveal your IP address to that service. On Android it depends on the app version:</p>
 <ul>
-<li><strong>Version 5.5.0 and later:</strong> card details, pictures and prices come from <a href="https://tcgdex.dev">TCGdex</a>. The prices are TCGplayer's market prices, as published by TCGdex. For some cards that TCGdex has no picture of, the app loads the picture from pokemontcg.io or from our own storage at Google (Cloud Storage for Firebase).</li>
+<li><strong>Version 5.5.0 and later:</strong> card details, pictures and prices come from <a href="https://tcgdex.dev">TCGdex</a>. The prices are TCGplayer and Cardmarket prices, as published by TCGdex. For some cards that TCGdex has no picture of, the app loads the picture from pokemontcg.io or from our own storage at Google (Cloud Storage for Firebase).</li>
 <li><strong>Earlier versions:</strong> card details, pictures and prices come from <a href="https://pokemontcg.io">pokemontcg.io</a>, <a href="https://www.tcgplayer.com">TCGplayer</a> and, for Brazilian prices, Liga Pokémon and some Brazilian card stores.</li>
 </ul>
 <p>Our own picture storage answers only the genuine app. Before the first picture from it, Google Play checks the app and the device (Firebase App Check with the Play Integrity API). For that check, Google processes information about the app, whether it was installed from Google Play by a Google account on the device, and a security certificate of the device. We use it only to protect the storage from misuse, not to identify you.</p>
@@ -92,13 +92,15 @@ ul{padding-left:1.3em}
 <h2 id="usage">Usage data</h2>
 <p><strong>Android, version 5.5.0 and later.</strong> The app collects how it is used, to see what works and what to fix. Whether it asks you first depends on where you are:</p>
 <ul>
-<li><strong>In the EU/EEA, the UK and Switzerland:</strong> at an app start after your first one, the app asks. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</li>
-<li><strong>In other countries, including Brazil:</strong> collection is <strong>on from the first time you open the app, without a question</strong>. You can turn it off any time. Our legal basis, where the law asks for one (such as Brazil's LGPD), is our legitimate interest in improving the app, and turning it off is how you object.</li>
+<li><strong>In the EU/EEA, the UK, Switzerland, Canada and South Korea:</strong> at an app start after your first one, the app asks. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</li>
+<li><strong>In Brazil:</strong> at an app start after your first one, the app shows a notice. Nothing is sent before you close it with <strong>OK</strong>. <strong>Turn off</strong> in the notice keeps collection off.</li>
+<li><strong>In other countries:</strong> collection is <strong>on from the first time you open the app, without a question</strong>.</li>
 </ul>
-<p>The app decides this from your SIM card, mobile network, region setting and time zone, on your device. An answer you gave before is kept wherever you are.</p>
+<p>You can turn it off any time, in every country. Where we don't ask for your agreement and the law requires a legal basis (such as Brazil's LGPD), it is our legitimate interest in improving the app, and turning it off is how you object.</p>
+<p>The app decides this from your SIM card, mobile network, region setting and time zone, on your device. If they point to different countries, the stricter rule applies. An answer you gave before is kept wherever you are.</p>
 <p><strong>Google Analytics for Firebase</strong> collects on our behalf:</p>
 <ul>
-<li>when you open the app and for how long. The first data sent also includes when you first opened the app and, if you were asked, how long it had been open when you tapped Agree,</li>
+<li>when you open the app and for how long. The first data sent also includes when you first opened the app and, if you saw the question or the notice, how long it had been open when you closed it,</li>
 <li>how you installed the app (the install source Google Play reports, such as a link or a search),</li>
 <li>that the card scanner was opened, and how a scan ended: sure match, you had to choose, or not found,</li>
 <li>that a card was opened and from which screen, or added to a deck or the collection,</li>
