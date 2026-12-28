@@ -43,7 +43,7 @@ ul{padding-left:1.3em}
 <tr><td>Approximate location (from IP address)</td><td>Yes, only after you agree</td><td>Show ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Ad interactions and diagnostics</td><td>Yes, only after you agree</td><td>Show and measure ads, prevent fraud</td><td>Google AdMob</td></tr>
 <tr><td>Crash reports (error details, device model, Android version, random install ID)</td><td>Only the reports you choose to send</td><td>Find and fix crashes</td><td>Google Firebase Crashlytics (as our service provider)</td></tr>
-<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>Only if you agree</td><td>See what works and what to fix</td><td>Google Analytics for Firebase (as our service provider)</td></tr>
+<tr><td>Usage data, on Android from version 5.5.0 (app opens, install source, scans and whether a card was found, cards opened or added, rating requests, ads requested, shown or tapped, crashes when you send a report, app and Android version, language, device model, approximate location from IP address, random install ID)</td><td>In the EU/EEA, the UK and Switzerland only if you agree. Elsewhere yes, until you turn it off</td><td>See what works and what to fix</td><td>Google Analytics for Firebase (as our service provider)</td></tr>
 </tbody>
 </table></div>
 
@@ -90,10 +90,15 @@ ul{padding-left:1.3em}
 <p>Reports are processed by <strong>Google Firebase Crashlytics</strong> on our behalf and kept for 90 days. Google does not use them for advertising. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>. To delete crash reports you sent, contact us at the address above.</p>
 
 <h2 id="usage">Usage data</h2>
-<p><strong>Android, version 5.5.0 and later.</strong> At an app start after your first one, the app asks whether it may collect how you use it. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</p>
-<p>If you agree, <strong>Google Analytics for Firebase</strong> collects on our behalf:</p>
+<p><strong>Android, version 5.5.0 and later.</strong> The app collects how it is used, to see what works and what to fix. Whether it asks you first depends on where you are:</p>
 <ul>
-<li>when you open the app and for how long. The first data sent also includes when you first opened the app and how long it had been open when you tapped Agree,</li>
+<li><strong>In the EU/EEA, the UK and Switzerland:</strong> at an app start after your first one, the app asks. <strong>Nothing is sent until you tap Agree</strong>, and the app works the same if you don't.</li>
+<li><strong>In other countries, including Brazil:</strong> collection is <strong>on from the first time you open the app, without a question</strong>. You can turn it off any time. Our legal basis, where the law asks for one (such as Brazil's LGPD), is our legitimate interest in improving the app, and turning it off is how you object.</li>
+</ul>
+<p>The app decides this from your SIM card, mobile network, region setting and time zone, on your device. An answer you gave before is kept wherever you are.</p>
+<p><strong>Google Analytics for Firebase</strong> collects on our behalf:</p>
+<ul>
+<li>when you open the app and for how long. The first data sent also includes when you first opened the app and, if you were asked, how long it had been open when you tapped Agree,</li>
 <li>how you installed the app (the install source Google Play reports, such as a link or a search),</li>
 <li>that the card scanner was opened, and how a scan ended: sure match, you had to choose, or not found,</li>
 <li>that a card was opened and from which screen, or added to a deck or the collection,</li>
