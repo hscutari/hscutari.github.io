@@ -1,0 +1,120 @@
+/* Grandline landing page, shared by the English and Portuguese pages.
+   Colors and lettering are the app's own "Grand Line" style. */
+@font-face{font-family:"Lilita One";font-display:swap;src:url(fonts/lilita-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(fonts/barlow-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:light;--navy:#0B1F3F;--straw:#FFCD00;--sky:#62C3F8;--horizon:#A5DEFB;--wave:#3F86CF;--sea:#2E62A3;--deep:#1C4A86;--sign:#C98443;--deck:#7A4520}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--deep);-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;color:var(--navy);font:500 18px/1.5 Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+img,svg{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:4px solid var(--navy);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 3px #fff}
+.skip{position:absolute;left:16px;top:-80px;z-index:9;background:#fff;padding:12px 18px;border-radius:0 0 12px 12px}.skip:focus{top:0}
+.in{position:relative;z-index:2;max-width:1160px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left));padding-right:max(5vw,18px,env(safe-area-inset-right));width:100%}
+h1,h2,h3,dt,.brand{font-family:"Lilita One",Barlow,system-ui,sans-serif;font-weight:400;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,4.4vw,3.2rem);line-height:1.12;margin-bottom:18px}
+h3{font-size:1.5rem;line-height:1.2}
+p{margin:0 0 14px;max-width:60ch}
+/* Navy outline and drop, like the app's titles */
+.out{color:#fff;text-shadow:0.085em 0.000em 0 var(--navy),0.081em 0.026em 0 var(--navy),0.069em 0.050em 0 var(--navy),0.050em 0.069em 0 var(--navy),0.026em 0.081em 0 var(--navy),0.000em 0.085em 0 var(--navy),-0.026em 0.081em 0 var(--navy),-0.050em 0.069em 0 var(--navy),-0.069em 0.050em 0 var(--navy),-0.081em 0.026em 0 var(--navy),-0.085em 0.000em 0 var(--navy),-0.081em -0.026em 0 var(--navy),-0.069em -0.050em 0 var(--navy),-0.050em -0.069em 0 var(--navy),-0.026em -0.081em 0 var(--navy),-0.000em -0.085em 0 var(--navy),0.026em -0.081em 0 var(--navy),0.050em -0.069em 0 var(--navy),0.069em -0.050em 0 var(--navy),0.081em -0.026em 0 var(--navy),0.085em 0.070em 0 var(--navy),0.081em 0.096em 0 var(--navy),0.069em 0.120em 0 var(--navy),0.050em 0.139em 0 var(--navy),0.026em 0.151em 0 var(--navy),0.000em 0.155em 0 var(--navy),-0.026em 0.151em 0 var(--navy),-0.050em 0.139em 0 var(--navy),-0.069em 0.120em 0 var(--navy),-0.081em 0.096em 0 var(--navy),-0.085em 0.070em 0 var(--navy),-0.081em 0.044em 0 var(--navy),-0.069em 0.020em 0 var(--navy),-0.050em 0.001em 0 var(--navy),-0.026em -0.011em 0 var(--navy),-0.000em -0.015em 0 var(--navy),0.026em -0.011em 0 var(--navy),0.050em 0.001em 0 var(--navy),0.069em 0.020em 0 var(--navy),0.081em 0.044em 0 var(--navy)}
+.straw{color:var(--straw)}
+ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+li{position:relative;padding-left:38px}
+li::before{content:"";position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;border:3px solid var(--navy);background:var(--straw) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='m4.5 9.5 3 3 6-7' fill='none' stroke='%230B1F3F' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+
+/* Sky with sun rays */
+.sky{position:relative;overflow:hidden;background:repeating-conic-gradient(from 4deg at 72% 62%,var(--sky) 0 9deg,#7DCEFA 9deg 18deg)}
+.cloud{position:absolute;z-index:1;width:120px}
+.c1{left:46%;top:92px}.c2{left:-34px;top:47%;width:96px}.c3{right:3%;top:120px;width:150px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px}
+header nav{display:flex;gap:10px;align-items:center}
+.brand{display:flex;align-items:center;gap:12px;font-size:1.5rem;text-decoration:none}
+.brand img{border-radius:12px;border:3px solid var(--navy)}
+header nav a{display:flex;align-items:center;min-height:46px;padding:0 18px;font-weight:700;text-decoration:none;border-radius:24px}
+.lang{background:#fff;border:3px solid var(--navy);box-shadow:0 4px 0 var(--navy)}
+header nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:24px;align-items:center;padding-top:28px}
+.copy{padding-bottom:64px}
+h1{font-size:clamp(2.7rem,5.6vw,4.5rem);line-height:1.1}
+h1 span{display:block}
+.pill{display:inline-block;margin:22px 0 18px;background:var(--navy);color:#fff;font-weight:700;border-radius:24px;padding:6px 18px}
+.lead{font-size:1.25rem;max-width:33rem;margin-bottom:26px}
+.play{display:inline-block;border-radius:10px;margin:4px 0}
+.play img{height:66px;width:auto}
+.perks{margin:16px 0 0;font-weight:700}
+.phone{width:100%;border:9px solid var(--navy);border-radius:13%/6%;background:var(--navy);box-shadow:0 12px 0 #0b1f3f59}
+.stage{position:relative;width:min(330px,74%);margin:0 auto -150px;transform:rotate(3deg)}
+.stage .phone{position:relative}
+.card{position:absolute;width:62%;top:17%;filter:drop-shadow(0 9px 0 #0b1f3f59)}
+.k1{left:-36%;transform:rotate(-15deg)}.k2{right:-34%;transform:rotate(13deg)}
+.wave{position:relative;z-index:3;height:60px;background:repeat-x 0 0/170px 60px}
+.wave.light{background-image:url(wave-light.svg)}
+.wave.sea{margin-top:-22px}
+.wave.deep{background-image:url(wave-deep.svg);background-position-x:60px}
+/* Front wave: the back wave's color fills the gaps behind it */
+.wave.light+.wave{margin-top:-22px;background:url(wave-sea.svg) 85px 0/170px 60px repeat-x,linear-gradient(transparent 21px,var(--wave) 21px)}
+.wave.light+.wave.deep{background-image:url(wave-deep.svg),linear-gradient(transparent 21px,var(--wave) 21px)}
+
+section{position:relative;overflow:hidden}
+section.sea{background:var(--sea);color:#fff;margin-top:-1px}
+section.deep,footer.deep{background:var(--deep);color:#fff;margin-top:-1px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,84px);align-items:center;padding-top:72px;padding-bottom:72px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:520px;width:100%;margin:0 auto}
+.pair .phone,.tri .phone{border-width:7px}
+.low{margin-top:52px}
+.sea .two{padding-bottom:56px}
+.deep .in{padding-top:44px}
+.head{display:grid;grid-template-columns:1fr 1fr;gap:12px clamp(32px,6vw,84px);align-items:end;margin-bottom:44px}
+.head h2,.head p{margin:0}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,52px)}
+.tri>div{display:flex;flex-direction:column}
+.tri p{margin:6px 0 24px}
+.crop{height:430px;overflow:hidden;margin-top:auto;padding:0 14px}
+
+/* Beach: solid straw with a curved shoreline */
+.sand{background:var(--straw);border-top:4px solid var(--navy)}
+.decks{position:relative;padding-left:20%;margin-bottom:-190px}
+.decks .phone{width:min(300px,100%);margin-left:auto}
+.curve{position:absolute;left:0;top:27%;width:min(440px,88%);border:4px solid var(--navy);border-radius:18px;box-shadow:0 8px 0 var(--navy);transform:rotate(-4deg)}
+
+/* Ship's deck: planks */
+.deck{color:#fff;border-top:4px solid var(--navy);background:repeating-linear-gradient(180deg,var(--deck) 0 76px,#683919 76px 80px)}
+.deck .in{padding-top:64px;padding-bottom:76px}
+dl{margin:28px 0 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+dl>div{grid-column:span 2;background:#fff;color:var(--navy);border:3px solid var(--navy);border-radius:14px;box-shadow:0 5px 0 var(--navy);padding:18px 20px}
+dl>div:nth-child(4),dl>div:nth-child(5){grid-column:span 3}
+dl>div:nth-child(6){grid-column:span 2}dl>div:nth-child(7){grid-column:span 4}
+dt{font-size:1.3rem;margin-bottom:4px}dd{margin:0}
+
+.last{border-top:4px solid var(--navy);background:repeating-conic-gradient(from 4deg at 50% 100%,var(--sky) 0 9deg,#7DCEFA 9deg 18deg)}
+.last .c1{left:auto;right:5%;top:40px}.last .c2{top:55%;left:4%}
+.end{display:flex;align-items:center;justify-content:space-between;gap:40px;padding-top:68px;padding-bottom:20px}
+.end h2{margin-bottom:26px;max-width:14em}
+.qr{flex:none;display:flex;align-items:center;gap:20px;background:#fff;border:3px solid var(--navy);border-radius:18px;box-shadow:0 5px 0 var(--navy);padding:14px 24px 14px 14px}
+.qr p{margin:0;max-width:11.5rem}
+.sail{position:relative;z-index:1;max-width:1160px;margin:0 auto -26px;padding:0 5vw}
+.ship{width:clamp(170px,24vw,270px);margin:0 auto;transform-origin:50% 90%}
+@media (prefers-reduced-motion:no-preference){.ship{animation:bob 5s ease-in-out infinite alternate}@keyframes bob{from{transform:rotate(-3deg)}to{transform:rotate(3deg) translateY(5px)}}}
+footer{padding-bottom:40px;font-size:1rem}
+footer nav{display:flex;flex-wrap:wrap;gap:2px 28px;margin-bottom:16px;font-weight:700}
+footer nav a{display:flex;align-items:center;min-height:44px}
+footer p{max-width:76ch}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;gap:34px;padding-top:32px}
+  .copy{padding-bottom:0}
+  .c1{left:auto;right:12px;top:84px;width:84px}.c2,.c3{display:none}
+  .stage{width:min(270px,62vw)}
+  .two,.head{grid-template-columns:1fr}
+  .sea .two>div:first-child{order:2}
+  .two{padding-top:48px;padding-bottom:48px}
+  .tri{grid-template-columns:1fr;max-width:420px;margin:0 auto}
+  .crop{height:340px;padding:0 30px;margin-top:0;border-bottom:4px solid var(--navy)}
+  .tri>div:last-child .crop{border-bottom:0}
+  .decks{max-width:460px;width:100%;margin:0 auto -150px}
+  dl{grid-template-columns:1fr;gap:16px}dl>div:nth-child(n){grid-column:auto}
+  .end{padding-top:52px}.qr{display:none}
+  .last .c1{top:14px}
+}
+@media (max-width:480px){body{font-size:17px}.lead{font-size:1.15rem}.wide{display:none!important}.brand{font-size:1.3rem}}

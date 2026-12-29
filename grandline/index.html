@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grandline: card scanner for the One Piece Card Game</title>
+<meta name="description" content="Scan One Piece cards with your phone, see prices, track your collection and build decks. Free Android app, no ads, no account. Unofficial, made by fans.">
+<link rel="canonical" href="https://hscutari.github.io/grandline/">
+<link rel="alternate" hreflang="en" href="https://hscutari.github.io/grandline/">
+<link rel="alternate" hreflang="pt-BR" href="https://hscutari.github.io/grandline/pt/">
+<link rel="alternate" hreflang="x-default" href="https://hscutari.github.io/grandline/">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#62C3F8">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Grandline">
+<meta property="og:title" content="Grandline: scan, collect and build decks">
+<meta property="og:description" content="Scan One Piece cards with your phone, see prices, track your collection and build decks. Free Android app, no ads, no account. Unofficial, made by fans.">
+<meta property="og:url" content="https://hscutari.github.io/grandline/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta property="og:image" content="https://hscutari.github.io/grandline/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Grandline: scan, collect and build decks. Unofficial app.">
+<meta name="twitter:card" content="summary_large_image">
+<!-- App details for search engines. Keep them true to the Google Play listing and to this page.
+     No rating or review unless Google Play shows a real one. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "@id": "https://hscutari.github.io/grandline/#app",
+  "name": "Grandline",
+  "alternateName": [
+    "Grandline: TCG Card Scanner",
+    "Grandline: Scanner de Cartas"
+  ],
+  "description": "Scan One Piece cards with your phone, see prices, track your collection and build decks. Free Android app, no ads, no account. Unofficial, made by fans.",
+  "url": "https://hscutari.github.io/grandline/",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.hscutari.grandline",
+  "sameAs": "https://play.google.com/store/apps/details?id=com.hscutari.grandline",
+  "operatingSystem": "Android 8.0 or newer",
+  "applicationCategory": "EntertainmentApplication",
+  "inLanguage": [
+    "en",
+    "pt-BR"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "USD"
+  },
+  "image": "https://hscutari.github.io/grandline/assets/icon-512.png",
+  "screenshot": [
+    "https://hscutari.github.io/grandline/assets/screens/home-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/scan-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/found-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/collection-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/set-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/wishlist-en.webp",
+    "https://hscutari.github.io/grandline/assets/screens/add-en.webp"
+  ],
+  "featureList": [
+    "Scan One Piece Card Game cards by card number with the camera",
+    "Search cards by name or number",
+    "Collection with quantities and total value",
+    "Progress in each set",
+    "Prices in US dollars with their date",
+    "Wishlist with target prices",
+    "Deck builder with missing cards and cost curve",
+    "Deck check against the banned and restricted list",
+    "CSV import and export"
+  ],
+  "author": {
+    "@type": "Person",
+    "name": "Henrique Scutari",
+    "url": "https://hscutari.github.io/"
+  }
+}
+</script>
+<link rel="preload" href="assets/fonts/lilita-one-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/page.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="sky">
+  <svg class="cloud c1" viewBox="-4 -4 104 48" aria-hidden="true"><path d="M6 40C-6 38 -4 20 12 22 10 4 34 -4 42 10 52 -4 78 2 76 20 94 14 100 38 84 40z" fill="#fff" stroke="#0B1F3F" stroke-width="4"/></svg><svg class="cloud c2" viewBox="-4 -4 104 48" aria-hidden="true"><path d="M6 40C-6 38 -4 20 12 22 10 4 34 -4 42 10 52 -4 78 2 76 20 94 14 100 38 84 40z" fill="#fff" stroke="#0B1F3F" stroke-width="4"/></svg><svg class="cloud c3" viewBox="-4 -4 104 48" aria-hidden="true"><path d="M6 40C-6 38 -4 20 12 22 10 4 34 -4 42 10 52 -4 78 2 76 20 94 14 100 38 84 40z" fill="#fff" stroke="#0B1F3F" stroke-width="4"/></svg>
+  <header class="in">
+    <a class="brand" href="./"><img src="assets/icon-192.png" alt="" width="48" height="48">Grandline</a>
+    <nav><a class="wide" href="support/">Support</a><a class="lang" href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a></nav>
+  </header>
+  <main id="main" class="hero in">
+    <div class="copy">
+      <h1 class="out"><span>Scan, collect</span> <span class="straw">and build decks</span></h1>
+      <p class="pill">Unofficial app</p>
+      <p class="lead">Grandline is a free Android app for people who collect and play the One Piece Card Game. Point your camera at a card, see its price and add it to your collection.</p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=com.hscutari.grandline"><img src="assets/badges/google-play-en.png" alt="Get it on Google Play" width="564" height="168"></a>
+      <p class="perks">No ads. No account. Android 8.0 or newer.</p>
+    </div>
+    <div class="stage">
+      <img class="card k1" src="assets/card-flash.webp" alt="" width="360" height="504">
+      <img class="card k2" src="assets/card-burst.webp" alt="" width="360" height="504">
+      <img class="phone " src="assets/screens/home-en.webp" alt="Grandline home screen: a collection of 209 cards with its total value, a scan button and recently added cards" width="640" height="1388" fetchpriority="high">
+    </div>
+  </main>
+  <div class="wave light"></div><div class="wave sea"></div>
+</div>
+
+<section class="sea"><div class="in two">
+  <div class="pair"><img class="phone " src="assets/screens/scan-en.webp" alt="The scanner with a sample card inside the yellow frame" width="640" height="1388" loading="lazy"><img class="phone low" src="assets/screens/found-en.webp" alt="The card found, with a regular and a parallel version to choose from and their prices" width="640" height="1388" loading="lazy"></div>
+  <div>
+    <h2 class="out">Scan a card, pick the version</h2>
+    <p>The camera reads the number printed on the card. When a card has more than one version, such as a parallel, you choose the right one before adding it.</p>
+    <ul><li>There is no scan limit.</li><li>Scanning works without internet.</li><li>You can also type the name or number.</li></ul>
+  </div>
+</div><div class="wave deep"></div></section>
+
+<section class="deep"><div class="in">
+  <div class="head"><h2 class="out">See what your collection is worth</h2><p>Prices are in US dollars, with their date. They are estimates from OPTCG API, not offers. A card without a reliable price shows “No price yet”.</p></div>
+  <div class="tri">
+    <div><h3>Your total value</h3><p>Every card, how many you own, and what they add up to.</p><div class="crop"><img class="phone " src="assets/screens/collection-en.webp" alt="Collection screen with a total value and a list of cards with prices" width="640" height="1388" loading="lazy"></div></div>
+    <div><h3>Your progress in each set</h3><p>See which cards you have and how many are left.</p><div class="crop"><img class="phone " src="assets/screens/set-en.webp" alt="A set screen showing 87 of 120 cards and a grid of cards" width="640" height="1388" loading="lazy"></div></div>
+    <div><h3>Your wishlist</h3><p>Give a card a target price. The wishlist shows when it gets there.</p><div class="crop"><img class="phone " src="assets/screens/wishlist-en.webp" alt="Wishlist screen with cards, prices and target prices" width="640" height="1388" loading="lazy"></div></div>
+  </div>
+</div></section>
+
+<section class="sand"><div class="in two">
+  <div>
+    <h2>Build a deck and see what’s missing</h2>
+    <p>Pick a Leader and add cards. Grandline counts how many you still need and draws your cost curve.</p>
+    <ul><li>Shows how many of each card you own.</li><li>Checks the deck against the banned and restricted list, and shows the date of that list.</li></ul>
+  </div>
+  <div class="decks"><img class="phone " src="assets/screens/add-en.webp" alt="Adding cards to a deck, with the number of copies and how many you own" width="640" height="1388" loading="lazy"><img class="curve" src="assets/screens/curve-en.webp" alt="Cost curve of a sample deck: a bar for each cost from 0 to 10 or more" width="900" height="433" loading="lazy"></div>
+</div></section>
+
+<section class="deck"><div class="in">
+  <h2 class="out">Good to know</h2>
+  <dl>
+    <div><dt>Price</dt><dd>Free, with no ads and no in-app purchases.</dd></div>
+    <div><dt>Phone</dt><dd>Android 8.0 or newer. There is no iPhone version yet.</dd></div>
+    <div><dt>Where</dt><dd>On Google Play in most countries. Not in the European Economic Area, the United Kingdom or Switzerland for now.</dd></div>
+    <div><dt>Languages</dt><dd>The app is in English and Portuguese. The card list is in English.</dd></div>
+    <div><dt>Without internet</dt><dd>Scanning, search and your collection work. New prices and card pictures need a connection.</dd></div>
+    <div><dt>Your cards</dt><dd>They stay on your phone. You can export them to a CSV file and import them again.</dd></div>
+    <div><dt>Usage data</dt><dd>In most countries the app sends usage data, which you can turn off in Settings. The scanner also sends Google technical data. Read the <a href="privacy/">privacy policy</a>.</dd></div>
+  </dl>
+</div></section>
+
+<section class="sky last">
+  <svg class="cloud c1" viewBox="-4 -4 104 48" aria-hidden="true"><path d="M6 40C-6 38 -4 20 12 22 10 4 34 -4 42 10 52 -4 78 2 76 20 94 14 100 38 84 40z" fill="#fff" stroke="#0B1F3F" stroke-width="4"/></svg><svg class="cloud c2" viewBox="-4 -4 104 48" aria-hidden="true"><path d="M6 40C-6 38 -4 20 12 22 10 4 34 -4 42 10 52 -4 78 2 76 20 94 14 100 38 84 40z" fill="#fff" stroke="#0B1F3F" stroke-width="4"/></svg>
+  <div class="in end">
+    <div><h2 class="out">Ready to scan your first card?</h2><a class="play" href="https://play.google.com/store/apps/details?id=com.hscutari.grandline"><img src="assets/badges/google-play-en.png" alt="Get it on Google Play" width="564" height="168"></a></div>
+    <div class="qr"><img src="assets/qr.svg" alt="QR code that opens Grandline on Google Play" width="150" height="150" loading="lazy"><p>On a computer? Scan this code with your phone to open Google Play.</p></div>
+  </div>
+  <div class="sail"><svg class="ship" viewBox="0 0 130 112" aria-hidden="true" stroke="#0B1F3F" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M50 78V6M84 78V24"/><path d="M50 10C74 18 76 44 66 58H34C42 44 42 24 50 10z" fill="#fff"/><path d="M84 26C102 34 102 52 96 62H74C80 50 80 38 84 26z" fill="#fff"/><path d="M50 6 34 0V10z" fill="#D70000"/><path d="M8 72H112L122 58 116 92Q110 108 94 108H34Q14 106 8 72z" fill="#C98443"/><path d="M11 86H117L116 92Q110 108 94 108H34Q17 106 11 86z" fill="#AF6528" stroke="none"/><path d="M12 84H116" stroke="#D70000" stroke-width="5"/><path d="M8 72H112L122 58 116 92Q110 108 94 108H34Q14 106 8 72z" fill="none"/></svg></div>
+  <div class="wave light"></div><div class="wave deep"></div>
+</section>
+
+<footer class="deep"><div class="in">
+  <nav aria-label="Page links"><a href="support/">Support</a><a href="privacy/">Privacy policy</a><a href="pt/" hreflang="pt-BR" lang="pt-BR">Português</a><a href="mailto:pokescan.sprt@gmail.com">pokescan.sprt@gmail.com</a></nav>
+  <p class="legal">Grandline is an unofficial app made by fans. It is not affiliated with, endorsed or sponsored by Bandai, Shueisha, Toei Animation or Eiichiro Oda. One Piece and the One Piece Card Game belong to their respective owners.</p>
+  <p>The screens on this page are from the Android app, with made-up cards and prices. In the app, a drawing like these shows until the card’s picture loads.</p>
+  <p>Google Play and the Google Play logo are trademarks of Google LLC. Made by Henrique Scutari.</p>
+</div></footer>
+</body>
+</html>
