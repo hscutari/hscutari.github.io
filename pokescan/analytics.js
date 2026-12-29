@@ -111,9 +111,10 @@ window.POKESCAN_FIREBASE_MEASUREMENT_ID = "G-G0E8X4EQZ3";
     bar.className = "consent";
     bar.setAttribute("role", "dialog");
     bar.setAttribute("aria-label", t.q.split("?")[0] + "?");
-    bar.innerHTML = '<p></p><div class="consent-actions"><a href="privacy/#website"></a>' +
+    bar.innerHTML = '<p></p><div class="consent-actions"><a></a>' +
       '<button type="button" data-c="denied"></button><button type="button" data-c="granted" class="primary"></button></div>';
     bar.querySelector("p").textContent = t.q;
+    bar.querySelector("a").href = window.POKESCAN_PRIVACY_URL || "privacy/#website"; // pages in a subfolder set their own path
     bar.querySelector("a").textContent = t.more;
     bar.querySelector('[data-c="denied"]').textContent = t.no;
     bar.querySelector('[data-c="granted"]').textContent = t.yes;
