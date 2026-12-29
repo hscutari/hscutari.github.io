@@ -11,5 +11,6 @@ Public developer website for Henrique Scutari's Android and iOS apps, served by 
 - `pokescan/privacy/` – PokeScan privacy policy (Android and iOS).
 - `mtg-card-scanner/` – MTG Card Scanner landing page. Pictures and screenshots are listed in its `images.js`. Visit counting (`analytics.js`) shares the PokeScan page's Measurement ID and asks for consent; reports tell the pages apart by page path.
 - `mtg-card-scanner/app-privacy/` – MTG Card Scanner app privacy policy (Android and iOS). The app and its store pages link here, so keep the address. `mtg-card-scanner/privacy/` covers the web page only.
+- `duel-card-scanner/` – Duel Cards landing page in English, and `duel-card-scanner/pt/` in Portuguese. Two plain pages that share `assets/style.css`; change both when a fact changes, also in the app details (`application/ld+json`) at the top. No visit counting. `privacy/`, `support/` and `switches.json` beside it are used by the app: they are made in the app's own repository, so don't edit them here.
 
 Everything here is public. Never commit keys, keystores, google-services.json or passwords.
