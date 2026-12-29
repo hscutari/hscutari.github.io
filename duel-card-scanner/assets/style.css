@@ -1,0 +1,66 @@
+/* Duel Cards landing page, English and Portuguese. Loads nothing from other sites. */
+@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(archivo.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#1A1A1C;--panel:#29292C;--ink:#F6F3EC;--quiet:#BDB9B1;--line:#3B3B40;--accent:#FFCB6B}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--accent)}
+a:focus-visible{outline:3px solid #6FB3FF;outline-offset:4px;border-radius:8px}
+h1,h2,h3,p,ol,ul,figure{margin:0;padding:0}
+h1,h2,.brand{font-weight:700;font-stretch:112%;text-wrap:balance}
+h1{font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.06}
+h2{font-size:clamp(1.55rem,2.6vw,2.1rem);line-height:1.15}
+h3{font-size:1.12rem;line-height:1.3}
+.in{max-width:1180px;margin-inline:auto;padding-inline:max(5vw,20px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-size:1.2rem}
+.brand img{border-radius:11px}
+.lang{color:var(--ink);padding:10px 4px;text-underline-offset:4px}
+.top{overflow:hidden;margin-top:-80px;padding-top:80px}
+h1 span{white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:36px 0}
+.lead{font-size:1.2rem;color:var(--quiet);max-width:29rem;margin:20px 0 30px}
+.play{display:inline-block}
+.play img{height:62px;width:auto}
+.facts{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin-top:22px;font-weight:600}
+.qr{display:flex;align-items:center;gap:18px;margin-top:40px;color:var(--quiet);max-width:22rem}
+.qr img{border-radius:12px;flex:none}
+.hero>div:first-child{padding-bottom:40px}
+.stage{position:relative;height:640px;align-self:end}
+.arcs{position:absolute;width:140%;left:-17%;top:-170px;max-width:none;-webkit-mask-image:linear-gradient(transparent 14%,#000 36%);mask-image:linear-gradient(transparent 14%,#000 36%)}
+.phone{position:absolute;left:50%;top:20px;translate:-50% 0;width:min(350px,88%);border:1px solid #55555B;border-radius:32px}
+.scan{background:var(--panel);position:relative}
+.scan .in{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:64px;align-items:center;padding-block:72px}
+ol{list-style:none;counter-reset:s;margin-top:30px;display:grid;gap:26px}
+ol li{counter-increment:s;padding-left:58px;position:relative}
+ol li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;display:grid;place-items:center}
+ol p,.feats p,.know p{color:var(--quiet);margin-top:6px;max-width:36rem}
+.feats p{margin-top:12px}
+.card{display:block;width:100%;max-width:330px;margin:auto;font-family:Archivo,system-ui,sans-serif}
+figcaption{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 22px;color:var(--accent);font-weight:600;font-size:.95rem;margin-top:14px}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-block:72px}
+article{background:var(--panel);border-radius:20px;overflow:hidden;padding:34px 34px 0;display:flex;flex-direction:column;justify-content:space-between;gap:28px}
+article img{width:min(330px,100%);aspect-ratio:9/11.5;object-fit:cover;object-position:top;margin-inline:auto;border:1px solid #55555B;border-bottom:0;border-radius:26px 26px 0 0}
+.know{padding-bottom:80px}
+.know>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 40px;margin-top:30px}
+.end{border-block:1px solid var(--line)}
+.end .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-block:44px}
+footer{padding-block:34px 56px;color:var(--quiet);font-size:.93rem}
+footer p{max-width:46rem;margin-top:12px}
+nav{display:flex;flex-wrap:wrap;gap:4px 26px}
+nav a{padding-block:10px}
+@media(max-width:860px){
+  .hero,.scan .in{grid-template-columns:minmax(0,1fr);gap:36px}
+  .hero{padding-top:20px}
+  .hero>div:first-child{padding-bottom:0}
+  .qr{display:none}
+  .stage{height:480px}
+  .phone{width:min(310px,82%)}
+  .arcs{width:min(700px,165%);left:50%;translate:-50% 0;top:-110px}
+  .scan .in,.feats{padding-block:52px}
+  .know>div{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:620px){
+  .feats,.know>div{grid-template-columns:minmax(0,1fr)}
+  article{padding:26px 22px 0}
+}
