@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Leonida Guide – Unofficial GTA 6 map and cheats</title>
-<meta name="description" content="An unofficial GTA 6 guide for your phone: an offline map of Leonida, cheats with the buttons drawn out, cars, weapons and missions. Free on Android, iPhone soon.">
+<meta name="description" content="An unofficial GTA 6 guide for your phone: an offline map of Leonida, cheats with the buttons drawn out, cars, weapons and missions. Not available to download right now.">
 <link rel="canonical" href="https://hscutari.github.io/leonida-guide/">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -35,8 +35,6 @@
  "disambiguatingDescription": "Unofficial fan app. Not affiliated with, endorsed or sponsored by Rockstar Games or Take-Two Interactive.",
  "url": "https://hscutari.github.io/leonida-guide/",
  "mainEntityOfPage": "https://hscutari.github.io/leonida-guide/",
- "installUrl": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide",
- "sameAs": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide",
  "image": "https://hscutari.github.io/leonida-guide/assets/icon-512.png",
  "screenshot": [
   "https://hscutari.github.io/leonida-guide/assets/shot-map-en.webp",
@@ -64,8 +62,7 @@
   "@type": "Offer",
   "price": "0",
   "priceCurrency": "USD",
-  "availability": "https://schema.org/InStock",
-  "url": "https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide"
+  "availability": "https://schema.org/OutOfStock"
  },
  "author": {
   "@type": "Person",
@@ -126,6 +123,8 @@ header{display:flex;align-items:center;justify-content:space-between;gap:12px;pa
 h1{font-size:clamp(2.2rem,3.9vw,3.2rem);font-weight:900}
 .lead{font-size:1.18rem;margin:18px 0 28px;max-width:31rem}
 .stores{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.off{font-weight:700;padding:12px 18px;border:1.5px solid currentColor;border-radius:12px}
+.get .off{display:inline-block;margin-top:20px}
 .store{position:relative;display:block;border-radius:9px}
 .store img{height:54px;width:auto;max-width:none}
 .soon img{opacity:.8;filter:grayscale(1)}
@@ -223,7 +222,6 @@ h1{font-size:clamp(2.2rem,3.9vw,3.2rem);font-weight:900}
 .get .in{display:flex;gap:clamp(24px,4vw,56px);align-items:center}
 .get .qr{width:190px;height:190px;border-radius:18px;flex:none}
 .get p{margin:12px 0 22px;font-size:1.1rem;max-width:36rem}
-.onphone{display:none}
 footer{color:var(--mute);padding:36px 0 52px;font-size:.92rem}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:10px}
 footer a{color:var(--mango)}
@@ -248,7 +246,7 @@ footer p{max-width:62rem;margin-top:10px}
   .palm.a{width:300px;right:-150px}.palm.b{display:block;width:240px;right:auto;left:-120px}
   .tiles ul{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
   .map .in,.cards,.pair>.in{grid-template-columns:minmax(0,1fr)}
-  .get .qr,.onweb{display:none}.onphone{display:block}
+  .get{display:none}
   .gun{height:150px}
   .facts dl{grid-template-columns:minmax(0,1fr)}
 }
@@ -288,9 +286,7 @@ footer p{max-width:62rem;margin-top:10px}
       <h1 data-i18n="h1">All of Leonida in your pocket</h1>
       <p class="lead" data-i18n="lead">An unofficial GTA 6 guide for your phone. Find places on the map, look up cheats and compare cars and weapons while you play.</p>
       <div class="stores">
-        <a class="store play" data-track="play" href="https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlanding">
-          <img src="assets/badges/google-play-en.png" data-pt="assets/badges/google-play-pt.png" alt="Get it on Google Play" data-pt-alt="Disponível no Google Play" width="564" height="168">
-        </a>
+        <p class="off" data-i18n="off">Not on Google Play at the moment.</p>
         <span class="store soon" id="ios" data-track="appstore_soon">
           <img id="ios-badge" src="assets/badges/app-store-en.svg" data-pt="assets/badges/app-store-pt.svg" alt="Download on the App Store" data-pt-alt="Baixar na App Store" width="168" height="56">
           <span data-i18n="soon">Coming soon</span>
@@ -376,9 +372,9 @@ footer p{max-width:62rem;margin-top:10px}
 <section class="band facts" id="details"><div class="in">
   <h2 data-i18n="f">App details</h2>
   <dl>
-    <div><dt data-i18n="f_name">Name on Google Play</dt><dd data-i18n="f_name_v">GTA 6 Map &amp; Cheats: Leonida</dd></div>
+    <div><dt data-i18n="f_name">Name</dt><dd data-i18n="f_name_v">Leonida Guide</dd></div>
     <div><dt data-i18n="f_price">Price</dt><dd data-i18n="f_price_v">Free</dd></div>
-    <div><dt data-i18n="f_os">Works on</dt><dd data-i18n="f_os_v">Android 8.0 or later. The iPhone app is not out yet.</dd></div>
+    <div><dt data-i18n="f_os">Works on</dt><dd data-i18n="f_os_v">Android 8.0 or later, not on Google Play at the moment. The iPhone app is not out yet.</dd></div>
     <div><dt data-i18n="f_langs">Languages</dt><dd data-i18n="f_langs_v">Menus in English, French and Brazilian Portuguese. Guide text in English for now.</dd></div>
     <div><dt data-i18n="f_offline">Offline</dt><dd data-i18n="f_offline_v">The guide works offline. Vehicle and weapon pictures need internet the first time.</dd></div>
     <div><dt data-i18n="f_age">Age rating</dt><dd data-i18n="f_age_v">Teen (ESRB)</dd></div>
@@ -390,12 +386,9 @@ footer p{max-width:62rem;margin-top:10px}
 <section class="get"><div class="in">
   <img class="qr" src="assets/qr.png" alt="QR code for this page" data-pt-alt="Código QR desta página" width="190" height="190">
   <div>
-    <h2 data-i18n="qrt">Get it on your phone</h2>
-    <p class="onweb" data-i18n="qr">Scan the code with your phone camera. On Google Play the app is listed as “GTA 6 Map &amp; Cheats: Leonida”.</p>
-    <p class="onphone" data-i18n="qrm">On Google Play the app is listed as “GTA 6 Map &amp; Cheats: Leonida”.</p>
-    <a class="store play" data-track="play_bottom" href="https://play.google.com/store/apps/details?id=com.hscutari.leonidaguide&amp;referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlanding">
-          <img src="assets/badges/google-play-en.png" data-pt="assets/badges/google-play-pt.png" alt="Get it on Google Play" data-pt-alt="Disponível no Google Play" width="564" height="168">
-        </a>
+    <h2 data-i18n="qrt">Keep this page on your phone</h2>
+    <p class="onweb" data-i18n="qr">Scan the code with your phone camera to open this page there.</p>
+    <p class="off" data-i18n="off">Not on Google Play at the moment.</p>
   </div>
 </div></section>
 
@@ -414,7 +407,6 @@ footer p{max-width:62rem;margin-top:10px}
 <script src="analytics.js"></script>
 <script>
 (function(){
-  var PLAY_ID='com.hscutari.leonidaguide';
   // Set to the App Store URL once the iPhone app is live, e.g. 'https://apps.apple.com/app/id0000000000'
   var APP_STORE_URL='';
   // English lives in the HTML above; this is the Portuguese version of the same keys.
@@ -443,12 +435,12 @@ footer p{max-width:62rem;margin-top:10px}
     m1:'Missões em ordem',m1d:'Marque conforme avança. Os detonados com spoiler ficam escondidos até você pedir.',
     m2:'Atributos das armas',m2d:'Dano, precisão, manuseio e alcance em medidores simples, com o preço.',
     w1:'Dano',w2:'Precisão',w3:'Manuseio',w4:'Alcance',
-    qrt:'Baixe no seu celular',qr:'Escaneie o código com a câmera do celular. No Google Play, o app aparece como “GTA 6 Mapa e Códigos: Leonida”.',
-    qrm:'No Google Play, o app aparece como “GTA 6 Mapa e Códigos: Leonida”.',
+    qrt:'Leve esta página no celular',qr:'Escaneie o código com a câmera do celular para abrir esta página nele.',
+    off:'Fora do Google Play no momento.',
     f:'Detalhes do app',
-    f_name:'Nome no Google Play',f_name_v:'GTA 6 Mapa e Códigos: Leonida',
+    f_name:'Nome',f_name_v:'Leonida Guide',
     f_price:'Preço',f_price_v:'Grátis',
-    f_os:'Funciona em',f_os_v:'Android 8.0 ou mais recente. O app para iPhone ainda não saiu.',
+    f_os:'Funciona em',f_os_v:'Android 8.0 ou mais recente, fora do Google Play no momento. O app para iPhone ainda não saiu.',
     f_langs:'Idiomas',f_langs_v:'Menus em português do Brasil, inglês e francês. Textos do guia em inglês, por enquanto.',
     f_offline:'Sem internet',f_offline_v:'O guia funciona offline. As fotos de veículos e armas precisam de internet na primeira vez.',
     f_age:'Classificação',f_age_v:'14 anos',
@@ -468,7 +460,6 @@ footer p{max-width:62rem;margin-top:10px}
   all('img[data-pt],img[data-pt-alt]',function(e){e.dataset.en=e.getAttribute('src');e.dataset.enAlt=e.alt});
 
   var q=new URLSearchParams(location.search);
-  var src=(q.get('src')||q.get('utm_source')||'landing').replace(/[^\w.-]/g,'').slice(0,40)||'landing';
 
   function apply(lang){
     var pt=lang==='pt',d=pt?PT:EN;
@@ -482,8 +473,6 @@ footer p{max-width:62rem;margin-top:10px}
       e.alt=pt?e.dataset.ptAlt:e.dataset.enAlt;
     });
     all('.lang button',function(b){b.setAttribute('aria-pressed',b.dataset.lang===lang)});
-    all('.play',function(e){e.href='https://play.google.com/store/apps/details?id='+PLAY_ID+
-      '&hl='+(pt?'pt_BR':'en')+'&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=web&utm_campaign=landing')});
     count();
     window.LEONIDA_ANALYTICS.relabel();
   }
