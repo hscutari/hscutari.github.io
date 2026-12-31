@@ -13,11 +13,75 @@
 <meta property="og:site_name" content="MTG Card Scanner">
 <meta property="og:title" content="MTG Card Scanner – Scan it. Build it. Play it.">
 <meta property="og:description" content="Scan Magic cards, build your deck and track life totals. Free on Android.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:url" content="https://hscutari.github.io/mtg-card-scanner/">
 <meta property="og:image" content="https://hscutari.github.io/mtg-card-scanner/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MTG Card Scanner, a free Android app for Magic cards">
 <meta name="twitter:card" content="summary_large_image">
+<!-- App details for search engines and AI tools. Keep them true to the Google Play
+     listing and to the text on this page: no ratings unless Google Play shows them,
+     and no iOS until the iPhone app is live. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MobileApplication",
+      "@id": "https://hscutari.github.io/mtg-card-scanner/#app",
+      "name": "MTG Card Scanner, Deck & Life",
+      "alternateName": ["MTG Card Scanner", "MTG Scanner de Cartas e Decks"],
+      "description": "Scan Magic cards with your phone camera, build your deck and sideboard, and track life totals at the table. Free Android app with ads, no account needed. Unofficial fan app.",
+      "url": "https://hscutari.github.io/mtg-card-scanner/",
+      "sameAs": "https://play.google.com/store/apps/details?id=com.magicTCGV2.cardSearch",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.magicTCGV2.cardSearch",
+      "operatingSystem": "Android",
+      "applicationCategory": "EntertainmentApplication",
+      "contentRating": "Everyone",
+      "inLanguage": ["en", "pt-BR"],
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "image": "https://hscutari.github.io/mtg-card-scanner/assets/icon-192.png",
+      "screenshot": [
+        "https://hscutari.github.io/mtg-card-scanner/assets/screens/scan-en.webp",
+        "https://hscutari.github.io/mtg-card-scanner/assets/screens/deck-en.webp",
+        "https://hscutari.github.io/mtg-card-scanner/assets/screens/card-en.webp",
+        "https://hscutari.github.io/mtg-card-scanner/assets/screens/search-en.webp",
+        "https://hscutari.github.io/mtg-card-scanner/assets/screens/set-en.webp"
+      ],
+      "featureList": [
+        "Scan a Magic card by name with the camera (English cards)",
+        "Search cards by name and browse whole sets",
+        "Build a deck and sideboard",
+        "Save favorite cards",
+        "Export a deck as a PDF",
+        "Life counter for 1 to 6 players, with history"
+      ],
+      "author": { "@type": "Person", "name": "Henrique Scutari" }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://hscutari.github.io/mtg-card-scanner/",
+      "url": "https://hscutari.github.io/mtg-card-scanner/",
+      "name": "MTG Card Scanner – Scan cards, build decks, track life",
+      "description": "Scan Magic cards with your phone camera, build your deck and sideboard, and track life totals at the table. Free Android app, no account. Unofficial fan app.",
+      "inLanguage": "en",
+      "mainEntity": { "@id": "https://hscutari.github.io/mtg-card-scanner/#app" },
+      "workTranslation": {
+        "@type": "WebPage",
+        "@id": "https://hscutari.github.io/mtg-card-scanner/?lang=pt",
+        "url": "https://hscutari.github.io/mtg-card-scanner/?lang=pt",
+        "name": "MTG Card Scanner – Escaneie cartas, monte decks, conte a vida",
+        "description": "Escaneie cartas de Magic com a câmera do celular, monte seu deck e sideboard e controle os pontos de vida na mesa. App grátis para Android, sem cadastro. App de fã, não oficial.",
+        "inLanguage": "pt-BR",
+        "mainEntity": { "@id": "https://hscutari.github.io/mtg-card-scanner/#app" }
+      }
+    }
+  ]
+}
+</script>
 <link rel="preload" href="assets/fonts/cinzel-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Cinzel;font-weight:700;font-display:swap;src:url(assets/fonts/cinzel-latin-700-normal.woff2) format("woff2")}
@@ -233,7 +297,7 @@ footer p{margin:0 0 12px;max-width:62rem}
 <section class="life" aria-labelledby="life-title">
   <div class="in"><div class="life-head">
     <div><h2 id="life-title" data-i18n="lt">A life counter, ready to play</h2>
-    <p data-i18n="l">Try it here, it works like the one in the app. Tap a side to lose or gain 1 life, hold for 5, and tap the gem to change color. The app does this for 1, 2 or 4 players and keeps the history.</p></div>
+    <p data-i18n="l">Try it here, it works like the one in the app. Tap a side to lose or gain 1 life, hold for 5, and tap the gem to change color. The app does this for 1 to 6 players and keeps the history.</p></div>
     <button type="button" class="reset" id="reset"><svg class="ic" viewBox="0 0 256 256" aria-hidden="true"><path d="M224,128a96,96,0,0,1-94.71,96H128A95.38,95.38,0,0,1,62.1,197.8a8,8,0,0,1,11-11.63A80,80,0,1,0,71.43,71.39a3.07,3.07,0,0,1-.26.25L44.59,96H72a8,8,0,0,1,0,16H24a8,8,0,0,1-8-8V56a8,8,0,0,1,16,0V85.8L60.25,60A96,96,0,0,1,224,128Z"/></svg><span data-i18n="ng">New game</span></button>
   </div>
   <div class="table" id="table"></div></div>
@@ -278,6 +342,7 @@ footer p{margin:0 0 12px;max-width:62rem}
   var APP_STORE_URL='';
   var PT={
     title:'MTG Card Scanner – Escaneie cartas, monte decks, conte a vida',
+    metaDesc:'Escaneie cartas de Magic com a câmera do celular, monte seu deck e sideboard e controle os pontos de vida na mesa. App grátis para Android, sem cadastro. App de fã, não oficial.',
     h1:'<span>Escaneie.</span><span>Monte.</span><span>Jogue.</span>',
     lead:'Aponte o celular para uma carta de Magic e veja qual é. Coloque no seu deck e depois controle os pontos de vida de todo mundo na mesa.',
     soon:'Em breve',p1:'Grátis, com anúncios',p2:'Sem cadastro',p3:'Em português e inglês',
@@ -292,7 +357,7 @@ footer p{margin:0 0 12px;max-width:62rem}
     b3t:'Veja uma coleção inteira',b3:'Ou abra uma carta aleatória.',
     b4t:'Todos os lados da carta',b4:'Veja as outras versões e os dois lados das cartas de dupla face.',
     lt:'Contador de vida pronto para jogar',
-    l:'Teste aqui, funciona como o do app. Toque em um lado para perder ou ganhar 1 ponto de vida, segure para 5 e toque na gema para mudar a cor. No app, dá para 1, 2 ou 4 jogadores, com histórico.',
+    l:'Teste aqui, funciona como o do app. Toque em um lado para perder ou ganhar 1 ponto de vida, segure para 5 e toque na gema para mudar a cor. No app, dá para 1 a 6 jogadores, com histórico.',
     ng:'Nova partida',gt:'Escaneie sua primeira carta',
     qr:'Está no computador? Escaneie este código com a câmera do celular para abrir a página nele.',
     scan:'A câmera do app lendo uma carta de Magic',deck:'Um deck no app, com o número de cópias em cada carta',card:'A página da carta Serra Angel, com botões para colocar no deck ou no sideboard',
@@ -304,7 +369,8 @@ footer p{margin:0 0 12px;max-width:62rem}
     playAlt:'Disponível no Google Play',iosAlt:'App Store',qrAlt:'QR code desta página',langLabel:'Idioma',
     player:'Jogador',gain:'ganha 1 ponto de vida. Segure para 5.',lose:'perde 1 ponto de vida. Segure para 5.',color:'mudar cor'
   };
-  var EN={title:document.title,iosAlt:'App Store',langLabel:'Language',
+  var META=document.querySelector('meta[name="description"]');
+  var EN={title:document.title,metaDesc:META.content,iosAlt:'App Store',langLabel:'Language',
     player:'Player',gain:'gains 1 life. Hold for 5.',lose:'loses 1 life. Hold for 5.',color:'change color'};
   var $=function(id){return document.getElementById(id)},all=function(s,f){document.querySelectorAll(s).forEach(f)};
   all('[data-i18n]',function(e){EN[e.dataset.i18n]=e.textContent});
@@ -358,7 +424,7 @@ footer p{margin:0 0 12px;max-width:62rem}
   }
   function apply(l){
     D=l==='pt'?PT:EN;
-    document.documentElement.lang=l==='pt'?'pt-BR':'en';document.title=D.title;
+    document.documentElement.lang=l==='pt'?'pt-BR':'en';document.title=D.title;META.content=D.metaDesc;
     all('[data-i18n]',function(e){e.textContent=D[e.dataset.i18n]});
     all('[data-i18n-html]',function(e){e.innerHTML=D[e.dataset.i18nHtml]});
     all('.lang button',function(b){b.setAttribute('aria-pressed',b.dataset.lang===l)});
